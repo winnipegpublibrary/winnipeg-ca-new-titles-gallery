@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:07:26.481Z",
+  "generatedAt": "2026-12-05T13:53:07.948Z",
   "targets": [
     {
       "key": "fiction",
@@ -19,7 +19,7 @@
     {
       "key": "mystery",
       "ok": true,
-      "itemCount": 13
+      "itemCount": 30
     },
     {
       "key": "romance",
@@ -29,12 +29,12 @@
     {
       "key": "scifi",
       "ok": true,
-      "itemCount": 16
+      "itemCount": 30
     },
     {
       "key": "inspirational",
       "ok": true,
-      "itemCount": 0
+      "itemCount": 1
     },
     {
       "key": "genFiction",
@@ -49,7 +49,7 @@
     {
       "key": "largeType",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 0
     },
     {
       "key": "childrensFiction",
@@ -69,12 +69,12 @@
     {
       "key": "youngAdult",
       "ok": true,
-      "itemCount": 17
+      "itemCount": 30
     },
     {
       "key": "audiobooks",
       "ok": true,
-      "itemCount": 24
+      "itemCount": 9
     },
     {
       "key": "dvd",
