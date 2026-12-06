@@ -1,13 +1,8 @@
 {
-  "generatedAt": "2026-12-06T04:26:02.830Z",
+  "generatedAt": "2026-12-06T14:00:14.198Z",
   "lists": {
     "fiction": {
       "items": [
-        {
-          "title": "Ugly John",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471370%7EILS%7E0&ps=1000",
-          "isbn": "9781771967327"
-        },
         {
           "title": "Memory Keeper",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471337%7EILS%7E0&ps=1000",
@@ -17,6 +12,11 @@
           "title": "Midnight Merchant",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471338%7EILS%7E0&ps=1000",
           "isbn": "9780316369374"
+        },
+        {
+          "title": "Ugly John",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471370%7EILS%7E0&ps=1000",
+          "isbn": "9781771967327"
         },
         {
           "title": "Complicit",
@@ -34,6 +34,16 @@
           "isbn": "9781668214404"
         },
         {
+          "title": "Enter Bear : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471115%7EILS%7E0&ps=1000",
+          "isbn": "9781668237120"
+        },
+        {
+          "title": "Mountain Woman : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471344%7EILS%7E0&ps=1000",
+          "isbn": "9781668221754"
+        },
+        {
           "title": "Volcano Keeper",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471269%7EILS%7E0&ps=1000",
           "isbn": "9781400348008"
@@ -44,19 +54,29 @@
           "isbn": "9780385703321"
         },
         {
-          "title": "Enter Bear : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471115%7EILS%7E0&ps=1000",
-          "isbn": "9781668237120"
-        },
-        {
           "title": "Falling Maria",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471117%7EILS%7E0&ps=1000",
           "isbn": "9781037801662"
         },
         {
-          "title": "Mountain Woman : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471344%7EILS%7E0&ps=1000",
-          "isbn": "9781668221754"
+          "title": "Masquerade",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471335%7EILS%7E0&ps=1000",
+          "isbn": "9781778531156"
+        },
+        {
+          "title": "Missing Season",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471340%7EILS%7E0&ps=1000",
+          "isbn": "9781662543715"
+        },
+        {
+          "title": "Murdered Husband Returns",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471347%7EILS%7E0&ps=1000",
+          "isbn": "9798256515966"
+        },
+        {
+          "title": "Headfirst",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471224%7EILS%7E0&ps=1000",
+          "isbn": "9780802168740"
         },
         {
           "title": "Hollow of Evening",
@@ -79,14 +99,9 @@
           "isbn": "9781496763631"
         },
         {
-          "title": "Headfirst",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471224%7EILS%7E0&ps=1000",
-          "isbn": "9780802168740"
-        },
-        {
-          "title": "Inheritance : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471143%7EILS%7E0&ps=1000",
-          "isbn": "9780063489912"
+          "title": "Highblood : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471322%7EILS%7E0&ps=1000",
+          "isbn": "9781668242346"
         },
         {
           "title": "Ackermann",
@@ -99,44 +114,29 @@
           "isbn": "9781668286838"
         },
         {
-          "title": "Highblood : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471322%7EILS%7E0&ps=1000",
-          "isbn": "9781668242346"
+          "title": "Inheritance : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471143%7EILS%7E0&ps=1000",
+          "isbn": "9780063489912"
         },
         {
-          "title": "Masquerade",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471335%7EILS%7E0&ps=1000",
-          "isbn": "9781778531156"
+          "title": "Monster Who Chose Me",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471342%7EILS%7E0&ps=1000",
+          "isbn": "9781628862621"
         },
         {
-          "title": "Missing Season",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471340%7EILS%7E0&ps=1000",
-          "isbn": "9781662543715"
+          "title": "Teret Teret : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471367%7EILS%7E0&ps=1000",
+          "isbn": "9780063468382"
         },
         {
-          "title": "Murdered Husband Returns",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471347%7EILS%7E0&ps=1000",
-          "isbn": "9798256515966"
+          "title": "Lonesome Holler : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471236%7EILS%7E0&ps=1000",
+          "isbn": "9781250380784"
         },
         {
-          "title": "Briefly, Forever : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471099%7EILS%7E0&ps=1000",
-          "isbn": "9780385703406"
-        },
-        {
-          "title": "Empress of Cursed Realms",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471314%7EILS%7E0&ps=1000",
-          "isbn": "9781662546372"
-        },
-        {
-          "title": "Flower Valley",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471315%7EILS%7E0&ps=1000",
-          "isbn": "9781778980060"
-        },
-        {
-          "title": "Good Find : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471316%7EILS%7E0&ps=1000",
-          "isbn": "9781464293061"
+          "title": "Myth Keeper : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471248%7EILS%7E0&ps=1000",
+          "isbn": "9780735251359"
         },
         {
           "title": "Red Cherry : A Novel",
@@ -173,14 +173,14 @@
           "isbn": "9781997933106"
         },
         {
-          "title": "History of the Russian Revolution : Volume 2",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469743%7EILS%7E0&ps=1000",
-          "isbn": "9781913026783"
-        },
-        {
           "title": "History of the Russian Revolution : Volume 3",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469744%7EILS%7E0&ps=1000",
           "isbn": "9781913026790"
+        },
+        {
+          "title": "History of the Russian Revolution : Volume 2",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469743%7EILS%7E0&ps=1000",
+          "isbn": "9781913026783"
         },
         {
           "title": "Present at the Slaughter",
@@ -248,19 +248,9 @@
           "isbn": "9781551523996"
         },
         {
-          "title": "Take Note : A Nimble History of Shorthand",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471022%7EILS%7E0&ps=1000",
-          "isbn": "9781771967785"
-        },
-        {
           "title": "Travels with Rufous",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471028%7EILS%7E0&ps=1000",
           "isbn": "9781771646192"
-        },
-        {
-          "title": "Junji Ito: Dissection",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471052%7EILS%7E0&ps=1000",
-          "isbn": "9781974766871"
         },
         {
           "title": "Widows : The Last Feminist Taboo",
@@ -268,9 +258,14 @@
           "isbn": "9781908906694"
         },
         {
-          "title": "HBD Reset Cookbook",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470979%7EILS%7E0&ps=1000",
-          "isbn": "9780008804213"
+          "title": "Take Note : A Nimble History of Shorthand",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471022%7EILS%7E0&ps=1000",
+          "isbn": "9781771967785"
+        },
+        {
+          "title": "Junji Ito: Dissection",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471052%7EILS%7E0&ps=1000",
+          "isbn": "9781974766871"
         },
         {
           "title": "HBD Burn Cookbook",
@@ -278,9 +273,14 @@
           "isbn": "9780008804237"
         },
         {
-          "title": "Once There Were Giants",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470999%7EILS%7E0&ps=1000",
-          "isbn": "9781778404740"
+          "title": "HBD Reset Cookbook",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470979%7EILS%7E0&ps=1000",
+          "isbn": "9780008804213"
+        },
+        {
+          "title": "Tough Love",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470930%7EILS%7E0&ps=1000",
+          "isbn": "9780385699969"
         },
         {
           "title": "Song of Styrene : An Intimate History of Plastics",
@@ -293,19 +293,19 @@
           "isbn": "9780241822197"
         },
         {
-          "title": "Girl with a Camera : A Memoir",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470875%7EILS%7E0&ps=1000",
-          "isbn": "9781668061244"
-        },
-        {
           "title": "Migration : A Memoir of Moving On",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470989%7EILS%7E0&ps=1000",
           "isbn": "9781639551842"
         },
         {
-          "title": "Tough Love",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470930%7EILS%7E0&ps=1000",
-          "isbn": "9780385699969"
+          "title": "Once There Were Giants",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470999%7EILS%7E0&ps=1000",
+          "isbn": "9781778404740"
+        },
+        {
+          "title": "Girl with a Camera : A Memoir",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470875%7EILS%7E0&ps=1000",
+          "isbn": "9781668061244"
         }
       ]
     },
@@ -322,14 +322,14 @@
           "isbn": "9780063596467"
         },
         {
+          "title": "Tough Love",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470930%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9780385699969"
+        },
+        {
           "title": "Decline and Falling Over",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471042%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9780241822197"
-        },
-        {
-          "title": "Girl with a Camera : A Memoir",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470875%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781668061244"
         },
         {
           "title": "Migration : A Memoir of Moving On",
@@ -337,9 +337,9 @@
           "isbn": "9781639551842"
         },
         {
-          "title": "Tough Love",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470930%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9780385699969"
+          "title": "Girl with a Camera : A Memoir",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470875%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781668061244"
         },
         {
           "title": "Days in the Caucasus",
@@ -387,34 +387,14 @@
           "isbn": "9780735244849"
         },
         {
-          "title": "Prairie Wool",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470817%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781067353032"
-        },
-        {
-          "title": "Sober Mine : Letting Go of Blac Chyna and Living My Faith",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471017%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9780063495593"
-        },
-        {
           "title": "True Fire : Saint Augustine in Our Age of Crisis",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470932%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781668089415"
         },
         {
-          "title": "Ground Control : Losing My Child to Suicide",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470879%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781039014695"
-        },
-        {
-          "title": "Hear Me Out : On Air, off Air, and Everything in Between",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470880%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781443477017"
-        },
-        {
-          "title": "Hive Is a Heart That Crawls : A Memoir of Queer Family Making",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470882%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9780735250659"
+          "title": "Sober Mine : Letting Go of Blac Chyna and Living My Faith",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471017%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9780063495593"
         },
         {
           "title": "Attention, Please! : How I Made Friends with My ADHD Brain",
@@ -427,6 +407,26 @@
           "isbn": "9780062908537"
         },
         {
+          "title": "Hive Is a Heart That Crawls : A Memoir of Queer Family Making",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470882%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9780735250659"
+        },
+        {
+          "title": "Prairie Wool",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470817%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781067353032"
+        },
+        {
+          "title": "Hear Me Out : On Air, off Air, and Everything in Between",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470880%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781443477017"
+        },
+        {
+          "title": "Ground Control : Losing My Child to Suicide",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470879%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781039014695"
+        },
+        {
           "title": "Live Beautifully, Die Beautifully : Field Notes from the Edge of Impermanence",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468948%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781937006716"
@@ -437,19 +437,14 @@
           "isbn": "9781772127911"
         },
         {
-          "title": "Anti Diva Deux : A Trailblazer's Life in Music and Rebellion",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470840%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781770417724"
-        },
-        {
           "title": "Bet on Yourself : Why Faith and Fierceness Are All You Need",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470846%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9798217086290"
         },
         {
-          "title": "Possible Universe : A Memoir of Friendship Across Space and Time",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470912%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781039013216"
+          "title": "Anti Diva Deux : A Trailblazer's Life in Music and Rebellion",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470840%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781770417724"
         },
         {
           "title": "Comet : A Tale of Resistance and Redemption in World War II",
@@ -460,6 +455,11 @@
           "title": "Different Girl : A Memoir",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470757%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781668208533"
+        },
+        {
+          "title": "Possible Universe : A Memoir of Friendship Across Space and Time",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470912%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781039013216"
         }
       ]
     },
@@ -491,9 +491,9 @@
           "isbn": "9781538704172"
         },
         {
-          "title": "Eleanor and the Transatlantic Murders",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471313%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781496761736"
+          "title": "Murder Most Cryptic",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471346%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781250478122"
         },
         {
           "title": "Never to Return",
@@ -501,19 +501,14 @@
           "isbn": "9781662536496"
         },
         {
-          "title": "Murder Most Cryptic",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471346%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781250478122"
+          "title": "Eleanor and the Transatlantic Murders",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471313%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781496761736"
         },
         {
           "title": "Deadly Shore : A National Parks Mystery",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471309%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9798892428071"
-        },
-        {
-          "title": "Sharpen Your Knives",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471173%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9798217194865"
         },
         {
           "title": "Swing : A Mystery",
@@ -526,9 +521,19 @@
           "isbn": "9780062993526"
         },
         {
+          "title": "Pawsible Suspects : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471253%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9798217374908"
+        },
+        {
           "title": "Case of the Swindled Suffragist",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471100%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9781496749543"
+        },
+        {
+          "title": "Sharpen Your Knives",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471173%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9798217194865"
         },
         {
           "title": "Girl Number 8",
@@ -536,9 +541,9 @@
           "isbn": "9798217191215"
         },
         {
-          "title": "Pawsible Suspects : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471253%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9798217374908"
+          "title": "Framed for French Murder",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471125%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781496760951"
         },
         {
           "title": "Invisible Architect",
@@ -546,14 +551,14 @@
           "isbn": "9781662546266"
         },
         {
-          "title": "Framed for French Murder",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471125%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781496760951"
+          "title": "Eight Enchanting Elixirs",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470127%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781496764546"
         },
         {
-          "title": "Charlie Bright",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470116%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781641299091"
+          "title": "Parishioner : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470183%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9780802168092"
         },
         {
           "title": "Pendleton Family's Guide to Accidental Murder : A Mystery",
@@ -566,19 +571,14 @@
           "isbn": "9798892427234"
         },
         {
-          "title": "Parishioner : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470183%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9780802168092"
+          "title": "Charlie Bright",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470116%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781641299091"
         },
         {
           "title": "Last Match : A Novel",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470154%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9781668283165"
-        },
-        {
-          "title": "Eight Enchanting Elixirs",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470127%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781496764546"
         },
         {
           "title": "Lie Steal Kill",
@@ -591,29 +591,29 @@
           "isbn": "9781335002198"
         },
         {
-          "title": "Haunting of a Bront&euml; : Miss Darcy Investigates, Book Two",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470379%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781035054169"
-        },
-        {
           "title": "Deadly Cost",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470121%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9781613168585"
         },
         {
-          "title": "Murder in the Crocodile's Lair : A Bangalore Detectives Club Mystery",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470609%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9798897102778"
+          "title": "Haunting of a Bront&euml; : Miss Darcy Investigates, Book Two",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470379%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781035054169"
         },
         {
-          "title": "Black Cats Bookshop : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470362%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781250445209"
+          "title": "Scalpel's Edge : A Mystery",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470401%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781668015100"
         },
         {
           "title": "Murder Most Un-Canadian",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470389%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9798904119904"
+        },
+        {
+          "title": "Last Shot : The Warm, Witty and Utterly Addictive Cozy Mystery with a Brilliant Female Sleuth",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471233%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781399747899"
         }
       ]
     },
@@ -625,14 +625,9 @@
           "isbn": "9781628862621"
         },
         {
-          "title": "Deathsworn",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471311%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781250462756"
-        },
-        {
-          "title": "Coffee and Conjuring",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471199%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9780593726655"
+          "title": "Kissing Daisy : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471150%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781668098141"
         },
         {
           "title": "Unrequited Love Department : A Novel",
@@ -640,9 +635,14 @@
           "isbn": "9781668221730"
         },
         {
-          "title": "Kissing Daisy : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471150%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781668098141"
+          "title": "Coffee and Conjuring",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471199%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9780593726655"
+        },
+        {
+          "title": "Deathsworn",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471311%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781250462756"
         },
         {
           "title": "Trust Issues",
@@ -660,29 +660,9 @@
           "isbn": "9780385703284"
         },
         {
-          "title": "Gravity of Us : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471317%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9780778307389"
-        },
-        {
-          "title": "Deathrider",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471104%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781250339911"
-        },
-        {
           "title": "Lion (Standard Edition)",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471157%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9781628862324"
-        },
-        {
-          "title": "Sidekick",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470634%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9780593817568"
-        },
-        {
-          "title": "Fallen Demon: Deluxe Limited Edition",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471116%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781496755902"
         },
         {
           "title": "Road to Ruin : A Novel",
@@ -690,19 +670,24 @@
           "isbn": "9780778306955"
         },
         {
-          "title": "Shadowed Souls (Standard Edition) : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471261%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9780778334590"
+          "title": "Sidekick",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470634%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9780593817568"
         },
         {
-          "title": "Drawn Apart : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470579%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781668234280"
+          "title": "Deathrider",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471104%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781250339911"
         },
         {
-          "title": "Perfect Match",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470619%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781335002709"
+          "title": "Fallen Demon: Deluxe Limited Edition",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471116%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781496755902"
+        },
+        {
+          "title": "Gravity of Us : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471317%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9780778307389"
         },
         {
           "title": "Lotus Inn : A Novel",
@@ -710,14 +695,19 @@
           "isbn": "9781668062722"
         },
         {
-          "title": "With You Everywhere : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471176%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781662534928"
+          "title": "Drawn Apart : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470579%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781668234280"
         },
         {
-          "title": "Every Ordinary Thing",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471216%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9780593817797"
+          "title": "Shadowed Souls (Standard Edition) : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471261%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9780778334590"
+        },
+        {
+          "title": "Perfect Match",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470619%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781335002709"
         },
         {
           "title": "Conjure the Bones : A Novel",
@@ -725,14 +715,19 @@
           "isbn": "9781250414359"
         },
         {
-          "title": "Faking It Big : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471217%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9780063566958"
-        },
-        {
           "title": "Teammates to Lovers : A Novel",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471366%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9798217378425"
+        },
+        {
+          "title": "Every Ordinary Thing",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471216%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9780593817797"
+        },
+        {
+          "title": "Faking It Big : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471217%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9780063566958"
         },
         {
           "title": "Rival and Main",
@@ -745,19 +740,24 @@
           "isbn": "9798217374885"
         },
         {
+          "title": "With You Everywhere : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471176%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781662534928"
+        },
+        {
           "title": "Magical Matcha Teashop",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471240%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9780008797782"
         },
         {
-          "title": "Too Hexed to Handle",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470643%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781665977494"
-        },
-        {
           "title": "Brick Wall : An 831 Stories Romance",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470565%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9798893313543"
+        },
+        {
+          "title": "Too Hexed to Handle",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470643%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781665977494"
         },
         {
           "title": "Allergic to Love",
@@ -779,54 +779,19 @@
           "isbn": "9780385703321"
         },
         {
-          "title": "Empress of Cursed Realms",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471314%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781662546372"
-        },
-        {
           "title": "Orpheus",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470617%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9780316595513"
         },
         {
-          "title": "Blade That Remains",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471094%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9798217188482"
-        },
-        {
-          "title": "Anji in Shadow",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471183%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781250369352"
-        },
-        {
-          "title": "Door of Shadows",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471211%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9780316600989"
-        },
-        {
-          "title": "Fury of Dragons",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471222%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9780593641330"
-        },
-        {
-          "title": "Swindler's Song",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471365%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9798892428705"
-        },
-        {
-          "title": "Judge of Worlds",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471232%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9780316421935"
+          "title": "Empress of Cursed Realms",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471314%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781662546372"
         },
         {
           "title": "Deal in Death",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470575%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9781638932567"
-        },
-        {
-          "title": "Her Dark Empire (Deluxe Edition)",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471320%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781464261879"
         },
         {
           "title": "Paleomancer : A Novel",
@@ -844,14 +809,49 @@
           "isbn": "9780593954119"
         },
         {
-          "title": "Rest the Dawn",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471256%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781538781845"
+          "title": "Swindler's Song",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471365%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9798892428705"
+        },
+        {
+          "title": "Door of Shadows",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471211%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9780316600989"
+        },
+        {
+          "title": "Fury of Dragons",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471222%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9780593641330"
+        },
+        {
+          "title": "Judge of Worlds",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471232%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9780316421935"
+        },
+        {
+          "title": "Anji in Shadow",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471183%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781250369352"
+        },
+        {
+          "title": "Her Dark Empire (Deluxe Edition)",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471320%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781464261879"
+        },
+        {
+          "title": "Blade That Remains",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471094%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9798217188482"
         },
         {
           "title": "Last Queen of Faerie",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471152%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9781250373816"
+        },
+        {
+          "title": "Rest the Dawn",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471256%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781538781845"
         },
         {
           "title": "Black Star Line : Stories",
@@ -869,6 +869,11 @@
           "isbn": "9798892428972"
         },
         {
+          "title": "Haunting of Lady Death",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471318%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781250367907"
+        },
+        {
           "title": "Eighth Face",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471114%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9781035057849"
@@ -879,29 +884,9 @@
           "isbn": "9798217194933"
         },
         {
-          "title": "Haunting of Lady Death",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471318%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781250367907"
-        },
-        {
-          "title": "Untamed",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470434%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781668282885"
-        },
-        {
           "title": "Wishspun",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470651%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9798217190270"
-        },
-        {
-          "title": "Beginning of Always : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471188%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9798217481705"
-        },
-        {
-          "title": "Dream of Trees : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471212%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9798217377503"
         },
         {
           "title": "Where Fire Reigns",
@@ -912,6 +897,21 @@
           "title": "Zenith of Sorcery, Book 1",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471377%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9781638494782"
+        },
+        {
+          "title": "Untamed",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470434%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781668282885"
+        },
+        {
+          "title": "Dream of Trees : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471212%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9798217377503"
+        },
+        {
+          "title": "Beginning of Always : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471188%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9798217481705"
         },
         {
           "title": "How to Find a Nameless Fae",
@@ -937,11 +937,6 @@
     "genFiction": {
       "items": [
         {
-          "title": "Ugly John",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471370%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781771967327"
-        },
-        {
           "title": "Memory Keeper",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471337%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781035058679"
@@ -950,6 +945,11 @@
           "title": "Midnight Merchant",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471338%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9780316369374"
+        },
+        {
+          "title": "Ugly John",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471370%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781771967327"
         },
         {
           "title": "Complicit",
@@ -967,14 +967,19 @@
           "isbn": "9781668214404"
         },
         {
-          "title": "Volcano Keeper",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471269%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781400348008"
-        },
-        {
           "title": "Enter Bear : A Novel",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471115%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781668237120"
+        },
+        {
+          "title": "Mountain Woman : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471344%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781668221754"
+        },
+        {
+          "title": "Volcano Keeper",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471269%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781400348008"
         },
         {
           "title": "Falling Maria",
@@ -982,9 +987,24 @@
           "isbn": "9781037801662"
         },
         {
-          "title": "Mountain Woman : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471344%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781668221754"
+          "title": "Masquerade",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471335%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781778531156"
+        },
+        {
+          "title": "Missing Season",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471340%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781662543715"
+        },
+        {
+          "title": "Murdered Husband Returns",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471347%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9798256515966"
+        },
+        {
+          "title": "Headfirst",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471224%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9780802168740"
         },
         {
           "title": "Hollow of Evening",
@@ -1007,14 +1027,9 @@
           "isbn": "9781496763631"
         },
         {
-          "title": "Headfirst",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471224%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9780802168740"
-        },
-        {
-          "title": "Inheritance : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471143%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9780063489912"
+          "title": "Highblood : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471322%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781668242346"
         },
         {
           "title": "Ackermann",
@@ -1027,39 +1042,24 @@
           "isbn": "9781668286838"
         },
         {
-          "title": "Highblood : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471322%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781668242346"
+          "title": "Inheritance : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471143%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9780063489912"
         },
         {
-          "title": "Masquerade",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471335%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781778531156"
+          "title": "Teret Teret : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471367%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9780063468382"
         },
         {
-          "title": "Missing Season",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471340%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781662543715"
+          "title": "Lonesome Holler : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471236%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781250380784"
         },
         {
-          "title": "Murdered Husband Returns",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471347%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9798256515966"
-        },
-        {
-          "title": "Briefly, Forever : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471099%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9780385703406"
-        },
-        {
-          "title": "Flower Valley",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471315%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781778980060"
-        },
-        {
-          "title": "Good Find : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471316%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781464293061"
+          "title": "Myth Keeper : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471248%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9780735251359"
         },
         {
           "title": "Red Cherry : A Novel",
@@ -1082,9 +1082,9 @@
           "isbn": "9780063486812"
         },
         {
-          "title": "Charlotte Cane : A Novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471101%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9780063482814"
+          "title": "Briefly, Forever : A Novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471099%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9780385703406"
         }
       ]
     },
@@ -1094,16 +1094,6 @@
           "title": "Ex Utero",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471427%7EILS%7E0&ps=1000",
           "isbn": "9798875004179"
-        },
-        {
-          "title": "Across the Zodiac",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471280%7EILS%7E0&ps=1000",
-          "isbn": "9781962594387"
-        },
-        {
-          "title": "Interstellar Violin 1",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469987%7EILS%7E0&ps=1000",
-          "isbn": "9781647296285"
         },
         {
           "title": "Centuria, Vol. 5",
@@ -1146,14 +1136,14 @@
           "isbn": "9781974765645"
         },
         {
-          "title": "Ashe in Orbit, Vol. 1",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471291%7EILS%7E0&ps=1000",
-          "isbn": "9781974772384"
+          "title": "Interstellar Violin 1",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469987%7EILS%7E0&ps=1000",
+          "isbn": "9781647296285"
         },
         {
-          "title": "Bad Thoughts",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471294%7EILS%7E0&ps=1000",
-          "isbn": "9798903850433"
+          "title": "Across the Zodiac",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471280%7EILS%7E0&ps=1000",
+          "isbn": "9781962594387"
         },
         {
           "title": "Elusive Samurai, Vol. 23",
@@ -1211,34 +1201,44 @@
           "isbn": "9781770468955"
         },
         {
-          "title": "Dead Rock 7",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469970%7EILS%7E0&ps=1000",
-          "isbn": "9798900742557"
+          "title": "Ashe in Orbit, Vol. 1",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471291%7EILS%7E0&ps=1000",
+          "isbn": "9781974772384"
         },
         {
-          "title": "Batwoman Vol. 1: Eschatology",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471301%7EILS%7E0&ps=1000",
-          "isbn": "9781799510925"
-        },
-        {
-          "title": "Otaku X Gal 05",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470000%7EILS%7E0&ps=1000",
-          "isbn": "9798899100185"
-        },
-        {
-          "title": "Bizarro: Year None",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471306%7EILS%7E0&ps=1000",
-          "isbn": "9781799517238"
-        },
-        {
-          "title": "Beauty: New Strains Volume 1",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471302%7EILS%7E0&ps=1000",
-          "isbn": "9798903850259"
+          "title": "Bad Thoughts",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471294%7EILS%7E0&ps=1000",
+          "isbn": "9798903850433"
         },
         {
           "title": "Calgarification",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471383%7EILS%7E0&ps=1000",
           "isbn": "9781834560007"
+        },
+        {
+          "title": "Endless",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471424%7EILS%7E0&ps=1000",
+          "isbn": "9781545837634"
+        },
+        {
+          "title": "Everyone Loves a Jewel Thief",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471426%7EILS%7E0&ps=1000",
+          "isbn": "9798903850389"
+        },
+        {
+          "title": "Jagaaan Volume 3",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471464%7EILS%7E0&ps=1000",
+          "isbn": "9781419786402"
+        },
+        {
+          "title": "Kaijin Fugeki: Kindled Spirits 7",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471472%7EILS%7E0&ps=1000",
+          "isbn": "9781647296438"
+        },
+        {
+          "title": "Kaijin Fugeki: Kindled Spirits 8",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471473%7EILS%7E0&ps=1000",
+          "isbn": "9781647296889"
         }
       ]
     },
@@ -1273,14 +1273,14 @@
           "isbn": "9781779461414"
         },
         {
-          "title": "Bloodsucker",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469608%7EILS%7E0&ps=1000",
-          "isbn": "9798225029241"
-        },
-        {
           "title": "Fireproof",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469625%7EILS%7E0&ps=1000",
           "isbn": "9798225077631"
+        },
+        {
+          "title": "Bloodsucker",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469608%7EILS%7E0&ps=1000",
+          "isbn": "9798225029241"
         },
         {
           "title": "Forest of Secrets",
@@ -1308,14 +1308,14 @@
           "isbn": "9798225045616"
         },
         {
-          "title": "New Dragon Mage",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469661%7EILS%7E0&ps=1000",
-          "isbn": "9798217234004"
-        },
-        {
           "title": "Distance Between Us",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469615%7EILS%7E0&ps=1000",
           "isbn": "9798348041830"
+        },
+        {
+          "title": "New Dragon Mage",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469661%7EILS%7E0&ps=1000",
+          "isbn": "9798217234004"
         },
         {
           "title": "Thread of Light : Book 3 of the Iggy's Voyage Trilogy",
@@ -1323,24 +1323,9 @@
           "isbn": "9798385256327"
         },
         {
-          "title": "Bird Mouth : A Novel in Verse",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469607%7EILS%7E0&ps=1000",
-          "isbn": "9781419790508"
-        },
-        {
-          "title": "Dante N. Ferno Goes Mutts",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469613%7EILS%7E0&ps=1000",
-          "isbn": "9780374395056"
-        },
-        {
-          "title": "Sea Glass Girls",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469674%7EILS%7E0&ps=1000",
-          "isbn": "9780063427433"
-        },
-        {
-          "title": "Nugget",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469662%7EILS%7E0&ps=1000",
-          "isbn": "9780063279414"
+          "title": "Unidentified",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469682%7EILS%7E0&ps=1000",
+          "isbn": "9781546173496"
         },
         {
           "title": "Here We Glow Again",
@@ -1353,24 +1338,34 @@
           "isbn": "9781911766704"
         },
         {
-          "title": "Mythfall",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469659%7EILS%7E0&ps=1000",
-          "isbn": "9781665985499"
-        },
-        {
           "title": "Katara",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469641%7EILS%7E0&ps=1000",
           "isbn": "9780593859896"
         },
         {
-          "title": "Unidentified",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469682%7EILS%7E0&ps=1000",
-          "isbn": "9781546173496"
+          "title": "Sea Glass Girls",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469674%7EILS%7E0&ps=1000",
+          "isbn": "9780063427433"
         },
         {
-          "title": "Olive Oakes and the Cursed Doll",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469663%7EILS%7E0&ps=1000",
-          "isbn": "9781547615957"
+          "title": "Nugget",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469662%7EILS%7E0&ps=1000",
+          "isbn": "9780063279414"
+        },
+        {
+          "title": "Bird Mouth : A Novel in Verse",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469607%7EILS%7E0&ps=1000",
+          "isbn": "9781419790508"
+        },
+        {
+          "title": "Mythfall",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469659%7EILS%7E0&ps=1000",
+          "isbn": "9781665985499"
+        },
+        {
+          "title": "Dante N. Ferno Goes Mutts",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469613%7EILS%7E0&ps=1000",
+          "isbn": "9780374395056"
         },
         {
           "title": "Hatched",
@@ -1378,14 +1373,19 @@
           "isbn": "9780063491274"
         },
         {
+          "title": "Olive Oakes and the Cursed Doll",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469663%7EILS%7E0&ps=1000",
+          "isbn": "9781547615957"
+        },
+        {
           "title": "Clover's Luck",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470223%7EILS%7E0&ps=1000",
           "isbn": "9781443419819"
         },
         {
-          "title": "Lost and Found",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469650%7EILS%7E0&ps=1000",
-          "isbn": "9780374393229"
+          "title": "Marina vs. the Mermaids",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469653%7EILS%7E0&ps=1000",
+          "isbn": "9798217120321"
         },
         {
           "title": "Midnight at the Vampire Inn",
@@ -1393,9 +1393,9 @@
           "isbn": "9798217124114"
         },
         {
-          "title": "Marina vs. the Mermaids",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469653%7EILS%7E0&ps=1000",
-          "isbn": "9798217120321"
+          "title": "Lost and Found",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469650%7EILS%7E0&ps=1000",
+          "isbn": "9780374393229"
         }
       ]
     },
@@ -1467,11 +1467,6 @@
           "isbn": "9781536233636"
         },
         {
-          "title": "Aviarium : Welcome to the Museum",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469528%7EILS%7E0&ps=1000",
-          "isbn": "9781536255331"
-        },
-        {
           "title": "Make Sounds Like an Insect",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469554%7EILS%7E0&ps=1000",
           "isbn": "9781536232783"
@@ -1487,19 +1482,19 @@
           "isbn": "9781536250237"
         },
         {
-          "title": "Technology : Unlocking the Secrets of Software, Supercomputers, and AI",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469574%7EILS%7E0&ps=1000",
-          "isbn": "9798217316397"
-        },
-        {
-          "title": "How to Be a Bumblebee",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469841%7EILS%7E0&ps=1000",
-          "isbn": "9798217304677"
+          "title": "Aviarium : Welcome to the Museum",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469528%7EILS%7E0&ps=1000",
+          "isbn": "9781536255331"
         },
         {
           "title": "Animal Talk : What Are They Saying?",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469523%7EILS%7E0&ps=1000",
           "isbn": "9781459843615"
+        },
+        {
+          "title": "Color to the People : A Kid's Guide to the Power of Colors",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469535%7EILS%7E0&ps=1000",
+          "isbn": "9780593889220"
         },
         {
           "title": "Firefly: Femme Fatale of the Night",
@@ -1512,14 +1507,19 @@
           "isbn": "9798225070830"
         },
         {
+          "title": "How to Be a Bumblebee",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469841%7EILS%7E0&ps=1000",
+          "isbn": "9798217304677"
+        },
+        {
+          "title": "Technology : Unlocking the Secrets of Software, Supercomputers, and AI",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469574%7EILS%7E0&ps=1000",
+          "isbn": "9798217316397"
+        },
+        {
           "title": "Hunger Fighter : The Story of Maria Orosa, the Filipino War Hero Who Invented Banana Ketchup",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469549%7EILS%7E0&ps=1000",
           "isbn": "9780802856067"
-        },
-        {
-          "title": "Audubon's Birds of America : 13 Species Children Should Know",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469527%7EILS%7E0&ps=1000",
-          "isbn": "9783791376998"
         },
         {
           "title": "Book of Caterpillars",
@@ -1527,14 +1527,9 @@
           "isbn": "9780063449138"
         },
         {
-          "title": "Color to the People : A Kid's Guide to the Power of Colors",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469535%7EILS%7E0&ps=1000",
-          "isbn": "9780593889220"
-        },
-        {
-          "title": "Shohei Ohtani: a Who HQ Illustrated Biography",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469570%7EILS%7E0&ps=1000",
-          "isbn": "9798217247431"
+          "title": "Audubon's Birds of America : 13 Species Children Should Know",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469527%7EILS%7E0&ps=1000",
+          "isbn": "9783791376998"
         },
         {
           "title": "Where Land Meets Sea : Rising Oceans, Changing Coastlines",
@@ -1545,6 +1540,11 @@
           "title": "Great Philosophers : An Illustrated Guide to the Ideas That Shape Humanity",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469544%7EILS%7E0&ps=1000",
           "isbn": "9781497106444"
+        },
+        {
+          "title": "Shohei Ohtani: a Who HQ Illustrated Biography",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469570%7EILS%7E0&ps=1000",
+          "isbn": "9798217247431"
         },
         {
           "title": "Born to Dance : Mary Verdi-Fletcher and Her Dancing Wheels",
@@ -1561,14 +1561,14 @@
           "isbn": "9781772604849"
         },
         {
-          "title": "Daddy, Look!",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469319%7EILS%7E0&ps=1000",
-          "isbn": "9798999567642"
-        },
-        {
           "title": "Blue Door",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469301%7EILS%7E0&ps=1000",
           "isbn": "9781962770774"
+        },
+        {
+          "title": "Daddy, Look!",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469319%7EILS%7E0&ps=1000",
+          "isbn": "9798999567642"
         },
         {
           "title": "Color Me a World",
@@ -1581,19 +1581,9 @@
           "isbn": "9781779460929"
         },
         {
-          "title": "Daylight, Nightlight",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469321%7EILS%7E0&ps=1000",
-          "isbn": "9781459844681"
-        },
-        {
           "title": "Kaabah Cat",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469372%7EILS%7E0&ps=1000",
           "isbn": "9780063437852"
-        },
-        {
-          "title": "And by the Way",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469292%7EILS%7E0&ps=1000",
-          "isbn": "9798217041787"
         },
         {
           "title": "Someday Clover",
@@ -1601,24 +1591,19 @@
           "isbn": "9781771477079"
         },
         {
+          "title": "And by the Way",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469292%7EILS%7E0&ps=1000",
+          "isbn": "9798217041787"
+        },
+        {
+          "title": "Daylight, Nightlight",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469321%7EILS%7E0&ps=1000",
+          "isbn": "9781459844681"
+        },
+        {
           "title": "Did Your Mother Ever Tell You? : Words of Wisdom, Wit, and Love",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468815%7EILS%7E0&ps=1000",
           "isbn": "9780310167662"
-        },
-        {
-          "title": "We Thank Our Trees : A Tu B'Shevat Story",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469423%7EILS%7E0&ps=1000",
-          "isbn": "9798348041656"
-        },
-        {
-          "title": "Light Keepers",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469378%7EILS%7E0&ps=1000",
-          "isbn": "9781665970273"
-        },
-        {
-          "title": "B&eacute;b&eacute; Bouffant",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469296%7EILS%7E0&ps=1000",
-          "isbn": "9781774887653"
         },
         {
           "title": "Mom",
@@ -1626,34 +1611,24 @@
           "isbn": "9781250397270"
         },
         {
+          "title": "B&eacute;b&eacute; Bouffant",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469296%7EILS%7E0&ps=1000",
+          "isbn": "9781774887653"
+        },
+        {
+          "title": "Light Keepers",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469378%7EILS%7E0&ps=1000",
+          "isbn": "9781665970273"
+        },
+        {
+          "title": "We Thank Our Trees : A Tu B'Shevat Story",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469423%7EILS%7E0&ps=1000",
+          "isbn": "9798348041656"
+        },
+        {
           "title": "Kid Who Cracked the Code",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470231%7EILS%7E0&ps=1000",
           "isbn": "9781464238628"
-        },
-        {
-          "title": "Dear Petal : Emily Dickinson and Her Flower Friends",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469322%7EILS%7E0&ps=1000",
-          "isbn": "9780735271067"
-        },
-        {
-          "title": "Quiet",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469394%7EILS%7E0&ps=1000",
-          "isbn": "9781547618149"
-        },
-        {
-          "title": "Candy Corn Easter!",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469308%7EILS%7E0&ps=1000",
-          "isbn": "9798347102167"
-        },
-        {
-          "title": "Too Much!",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469418%7EILS%7E0&ps=1000",
-          "isbn": "9781805707721"
-        },
-        {
-          "title": "Sleepover Rock",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469406%7EILS%7E0&ps=1000",
-          "isbn": "9781623546588"
         },
         {
           "title": "Clouds Tell Us",
@@ -1661,19 +1636,19 @@
           "isbn": "9781779460707"
         },
         {
-          "title": "Erhu Sings",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469329%7EILS%7E0&ps=1000",
-          "isbn": "9798347101429"
-        },
-        {
           "title": "Granny Does Ballet",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469342%7EILS%7E0&ps=1000",
           "isbn": "9781772604887"
         },
         {
-          "title": "Perfect Ride",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469389%7EILS%7E0&ps=1000",
-          "isbn": "9781771476478"
+          "title": "Sleepover Rock",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469406%7EILS%7E0&ps=1000",
+          "isbn": "9781623546588"
+        },
+        {
+          "title": "Erhu Sings",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469329%7EILS%7E0&ps=1000",
+          "isbn": "9798347101429"
         },
         {
           "title": "Nature Is Everywhere",
@@ -1681,14 +1656,39 @@
           "isbn": "9781433851391"
         },
         {
+          "title": "Candy Corn Easter!",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469308%7EILS%7E0&ps=1000",
+          "isbn": "9798347102167"
+        },
+        {
+          "title": "Perfect Ride",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469389%7EILS%7E0&ps=1000",
+          "isbn": "9781771476478"
+        },
+        {
+          "title": "Quiet",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469394%7EILS%7E0&ps=1000",
+          "isbn": "9781547618149"
+        },
+        {
+          "title": "Dear Petal : Emily Dickinson and Her Flower Friends",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469322%7EILS%7E0&ps=1000",
+          "isbn": "9780735271067"
+        },
+        {
+          "title": "Too Much!",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469418%7EILS%7E0&ps=1000",
+          "isbn": "9781805707721"
+        },
+        {
           "title": "Bob",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469303%7EILS%7E0&ps=1000",
           "isbn": "9781771477017"
         },
         {
-          "title": "We So Extra",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469422%7EILS%7E0&ps=1000",
-          "isbn": "9798893961171"
+          "title": "Robin and the Flowers",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469398%7EILS%7E0&ps=1000",
+          "isbn": "9781419780875"
         },
         {
           "title": "Embroidered : The Story of a Kantha Blanket",
@@ -1696,28 +1696,28 @@
           "isbn": "9781771476607"
         },
         {
-          "title": "In Baba's Tiny Kitchen",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469366%7EILS%7E0&ps=1000",
-          "isbn": "9781771476898"
-        },
-        {
           "title": "Every Elephant Has a Name",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469330%7EILS%7E0&ps=1000",
           "isbn": "9781645474388"
+        },
+        {
+          "title": "In Baba's Tiny Kitchen",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469366%7EILS%7E0&ps=1000",
+          "isbn": "9781771476898"
         }
       ]
     },
     "youngAdult": {
       "items": [
         {
-          "title": "Flarestorm",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470044%7EILS%7E0&ps=1000",
-          "isbn": "9780063358317"
-        },
-        {
           "title": "Glamored",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470049%7EILS%7E0&ps=1000",
           "isbn": "9798225023065"
+        },
+        {
+          "title": "Flarestorm",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470044%7EILS%7E0&ps=1000",
+          "isbn": "9780063358317"
         },
         {
           "title": "Jackalope",
@@ -1755,14 +1755,14 @@
           "isbn": "9781459844247"
         },
         {
-          "title": "Waiting Years",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470107%7EILS%7E0&ps=1000",
-          "isbn": "9780823455577"
-        },
-        {
           "title": "Gravespell (Deluxe Edition)",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470051%7EILS%7E0&ps=1000",
           "isbn": "9781464272080"
+        },
+        {
+          "title": "Waiting Years",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470107%7EILS%7E0&ps=1000",
+          "isbn": "9780823455577"
         },
         {
           "title": "Something Unpredictable",
@@ -1775,14 +1775,9 @@
           "isbn": "9798217006243"
         },
         {
-          "title": "Featherfall",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470043%7EILS%7E0&ps=1000",
-          "isbn": "9781649379986"
-        },
-        {
-          "title": "This Lethal Love",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470097%7EILS%7E0&ps=1000",
-          "isbn": "9781682638699"
+          "title": "Our Fractured Fates",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470078%7EILS%7E0&ps=1000",
+          "isbn": "9780063327245"
         },
         {
           "title": "Swerve",
@@ -1790,19 +1785,9 @@
           "isbn": "9781459844124"
         },
         {
-          "title": "Clay",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470033%7EILS%7E0&ps=1000",
-          "isbn": "9781459845923"
-        },
-        {
-          "title": "Our Fractured Fates",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470078%7EILS%7E0&ps=1000",
-          "isbn": "9780063327245"
-        },
-        {
-          "title": "Matcha and Matches",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470069%7EILS%7E0&ps=1000",
-          "isbn": "9780063515505"
+          "title": "This Lethal Love",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470097%7EILS%7E0&ps=1000",
+          "isbn": "9781682638699"
         },
         {
           "title": "Boyfriend Distribution System",
@@ -1810,19 +1795,19 @@
           "isbn": "9780063480100"
         },
         {
-          "title": "Worse Than the Others",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470110%7EILS%7E0&ps=1000",
-          "isbn": "9780063449886"
+          "title": "Clay",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470033%7EILS%7E0&ps=1000",
+          "isbn": "9781459845923"
         },
         {
-          "title": "Spiraling Out",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470087%7EILS%7E0&ps=1000",
-          "isbn": "9781834021522"
+          "title": "Matcha and Matches",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470069%7EILS%7E0&ps=1000",
+          "isbn": "9780063515505"
         },
         {
-          "title": "Dragon Cursed",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470040%7EILS%7E0&ps=1000",
-          "isbn": "9781682818299"
+          "title": "Featherfall",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470043%7EILS%7E0&ps=1000",
+          "isbn": "9781649379986"
         },
         {
           "title": "Okay Girl",
@@ -1830,9 +1815,24 @@
           "isbn": "9780593429297"
         },
         {
+          "title": "Spiraling Out",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470087%7EILS%7E0&ps=1000",
+          "isbn": "9781834021522"
+        },
+        {
           "title": "Gutterwitch",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470052%7EILS%7E0&ps=1000",
           "isbn": "9798217225316"
+        },
+        {
+          "title": "Worse Than the Others",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470110%7EILS%7E0&ps=1000",
+          "isbn": "9780063449886"
+        },
+        {
+          "title": "Dragon Cursed",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470040%7EILS%7E0&ps=1000",
+          "isbn": "9781682818299"
         },
         {
           "title": "Kissing Cowboys",
@@ -1840,24 +1840,24 @@
           "isbn": "9780063513273"
         },
         {
-          "title": "Fox Bride",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470047%7EILS%7E0&ps=1000",
-          "isbn": "9780063569478"
+          "title": "Personal Space Issues",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470079%7EILS%7E0&ps=1000",
+          "isbn": "9780063566552"
         },
         {
-          "title": "Two Thousand Hours of Us",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470103%7EILS%7E0&ps=1000",
-          "isbn": "9780063346192"
-        },
-        {
-          "title": "Will They, Won't They",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470109%7EILS%7E0&ps=1000",
-          "isbn": "9798217003181"
+          "title": "Project Juni",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470080%7EILS%7E0&ps=1000",
+          "isbn": "9798348056193"
         },
         {
           "title": "Redemption Ark",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470081%7EILS%7E0&ps=1000",
           "isbn": "9781547621842"
+        },
+        {
+          "title": "Swarm Strike",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewya1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470092%7EILS%7E0&ps=1000",
+          "isbn": "9781547616565"
         }
       ]
     },
@@ -1938,16 +1938,6 @@
           "isbn": "9798875004179"
         },
         {
-          "title": "Across the Zodiac",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471280%7EILS%7E0&ps=1000",
-          "isbn": "9781962594387"
-        },
-        {
-          "title": "Interstellar Violin 1",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469987%7EILS%7E0&ps=1000",
-          "isbn": "9781647296285"
-        },
-        {
           "title": "Centuria, Vol. 5",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471387%7EILS%7E0&ps=1000",
           "isbn": "9781974716609"
@@ -1988,14 +1978,14 @@
           "isbn": "9781974765645"
         },
         {
-          "title": "Ashe in Orbit, Vol. 1",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471291%7EILS%7E0&ps=1000",
-          "isbn": "9781974772384"
+          "title": "Interstellar Violin 1",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469987%7EILS%7E0&ps=1000",
+          "isbn": "9781647296285"
         },
         {
-          "title": "Bad Thoughts",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471294%7EILS%7E0&ps=1000",
-          "isbn": "9798903850433"
+          "title": "Across the Zodiac",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471280%7EILS%7E0&ps=1000",
+          "isbn": "9781962594387"
         },
         {
           "title": "Elusive Samurai, Vol. 23",
@@ -2053,34 +2043,44 @@
           "isbn": "9781770468955"
         },
         {
-          "title": "Dead Rock 7",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1469970%7EILS%7E0&ps=1000",
-          "isbn": "9798900742557"
+          "title": "Ashe in Orbit, Vol. 1",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471291%7EILS%7E0&ps=1000",
+          "isbn": "9781974772384"
         },
         {
-          "title": "Batwoman Vol. 1: Eschatology",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471301%7EILS%7E0&ps=1000",
-          "isbn": "9781799510925"
-        },
-        {
-          "title": "Otaku X Gal 05",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470000%7EILS%7E0&ps=1000",
-          "isbn": "9798899100185"
-        },
-        {
-          "title": "Bizarro: Year None",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471306%7EILS%7E0&ps=1000",
-          "isbn": "9781799517238"
-        },
-        {
-          "title": "Beauty: New Strains Volume 1",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471302%7EILS%7E0&ps=1000",
-          "isbn": "9798903850259"
+          "title": "Bad Thoughts",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471294%7EILS%7E0&ps=1000",
+          "isbn": "9798903850433"
         },
         {
           "title": "Calgarification",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471383%7EILS%7E0&ps=1000",
           "isbn": "9781834560007"
+        },
+        {
+          "title": "Endless",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471424%7EILS%7E0&ps=1000",
+          "isbn": "9781545837634"
+        },
+        {
+          "title": "Everyone Loves a Jewel Thief",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471426%7EILS%7E0&ps=1000",
+          "isbn": "9798903850389"
+        },
+        {
+          "title": "Jagaaan Volume 3",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471464%7EILS%7E0&ps=1000",
+          "isbn": "9781419786402"
+        },
+        {
+          "title": "Kaijin Fugeki: Kindled Spirits 7",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471472%7EILS%7E0&ps=1000",
+          "isbn": "9781647296438"
+        },
+        {
+          "title": "Kaijin Fugeki: Kindled Spirits 8",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1471473%7EILS%7E0&ps=1000",
+          "isbn": "9781647296889"
         }
       ]
     },
@@ -2092,14 +2092,14 @@
           "isbn": "9781444864298"
         },
         {
-          "title": "A Christmas Surprise [large print edition] An Amish Romance",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468724%7EILS%7E0&ps=1000",
-          "isbn": "9781420540291"
-        },
-        {
           "title": "The Reimagining of Thornwood House [large print edition]",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468738%7EILS%7E0&ps=1000",
           "isbn": "9781420538229"
+        },
+        {
+          "title": "A Christmas Surprise [large print edition] An Amish Romance",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468724%7EILS%7E0&ps=1000",
+          "isbn": "9781420540291"
         },
         {
           "title": "All That's Unseen [large print edition] An Appalachian Memoir",
@@ -2147,14 +2147,9 @@
           "isbn": "9781420540093"
         },
         {
-          "title": "The Great Wherever [large print edition]",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468751%7EILS%7E0&ps=1000",
-          "isbn": "9781420541007"
-        },
-        {
-          "title": "Pretty Dead Things [large print edition]",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468725%7EILS%7E0&ps=1000",
-          "isbn": "9781420541380"
+          "title": "The Cruelest Month [large print edition]",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468744%7EILS%7E0&ps=1000",
+          "isbn": "9781420541168"
         },
         {
           "title": "Dead Before Tea Time [large print edition] An Agatha Raisin Mystery, 37",
@@ -2162,14 +2157,14 @@
           "isbn": "9781420540963"
         },
         {
-          "title": "The Cruelest Month [large print edition]",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468744%7EILS%7E0&ps=1000",
-          "isbn": "9781420541168"
+          "title": "Pretty Dead Things [large print edition]",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468725%7EILS%7E0&ps=1000",
+          "isbn": "9781420541380"
         },
         {
-          "title": "A Waltz to Remember [large print edition] A Ravenswood Novel, 6",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468719%7EILS%7E0&ps=1000",
-          "isbn": "9781420540659"
+          "title": "The Great Wherever [large print edition]",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468751%7EILS%7E0&ps=1000",
+          "isbn": "9781420541007"
         },
         {
           "title": "Rampage of the Desert Wolf [large print edition] A Smoke Jensen Novel of the West, 8",
@@ -2177,19 +2172,24 @@
           "isbn": "9781420538540"
         },
         {
+          "title": "A Waltz to Remember [large print edition] A Ravenswood Novel, 6",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468719%7EILS%7E0&ps=1000",
+          "isbn": "9781420540659"
+        },
+        {
           "title": "Sea of Charms [large print edition] A Spellshop Novel",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468729%7EILS%7E0&ps=1000",
           "isbn": "9781420539615"
         },
         {
-          "title": "The Calamity Club [large print edition]",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468754%7EILS%7E0&ps=1000",
-          "isbn": "9781420531428"
-        },
-        {
           "title": "The Someday Garden [large print edition]",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468747%7EILS%7E0&ps=1000",
           "isbn": "9781420540543"
+        },
+        {
+          "title": "The Calamity Club [large print edition]",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468754%7EILS%7E0&ps=1000",
+          "isbn": "9781420531428"
         },
         {
           "title": "Split Second [large print edition] Thirty-Two Switcheroo. A Stephanie Plum Novel, 32",
@@ -2212,14 +2212,14 @@
           "isbn": "9781420538533"
         },
         {
-          "title": "Whisper Creek [large print edition]",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468723%7EILS%7E0&ps=1000",
-          "isbn": "9798900821177"
-        },
-        {
           "title": "Just for the Plot [large print edition]",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468748%7EILS%7E0&ps=1000",
           "isbn": "9798900821139"
+        },
+        {
+          "title": "Whisper Creek [large print edition]",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468723%7EILS%7E0&ps=1000",
+          "isbn": "9798900821177"
         },
         {
           "title": "Love Song [large print edition]",
