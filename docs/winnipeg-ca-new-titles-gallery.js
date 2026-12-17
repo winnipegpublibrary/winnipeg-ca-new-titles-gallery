@@ -71,8 +71,8 @@
 
   // Bootstrap 5 classes (present on winnipeg.ca) for the period
   // buttons — the selected one is "secondary", the rest "light".
-  // Spacing and sizing come from the gallery's own CSS (.nt-period-nav),
-  // which keeps all the buttons on one line.
+  // Spacing and layout come from the gallery's own CSS (.nt-period-nav):
+  // side by side while every label fits on one line, stacked otherwise.
   const BUTTON_BASE_CLASS = 'btn nt-period-btn';
   const BUTTON_ACTIVE_CLASS = 'btn-secondary';
   const BUTTON_INACTIVE_CLASS = 'btn-light';
@@ -488,6 +488,46 @@
     });
   }
 
+  // Row layout only while every label fits on one line; otherwise
+  // stack them one per line. Measured rather than guessed from screen
+  // width, because the gallery can sit in a narrow box on a wide screen.
+  function fitButtons(parts) {
+    const nav = parts.nav;
+    if (!nav || !nav.isConnected) return;
+    nav.classList.remove('nt-period-nav--stacked');
+    const buttons = nav.querySelectorAll('.nt-period-btn');
+    let tooTight = false;
+    for (let i = 0; i < buttons.length; i++) {
+      if (buttons[i].scrollWidth > buttons[i].clientWidth + 1) {
+        tooTight = true;
+        break;
+      }
+    }
+    nav.classList.toggle('nt-period-nav--stacked', tooTight);
+  }
+
+  // Re-check whenever the gallery's width changes (window resize, phone
+  // rotation, sidebar collapsing) and once web fonts have loaded, since
+  // a different font changes how wide the labels are.
+  function watchButtonFit(parts) {
+    if (!parts.nav) return;
+    fitButtons(parts);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { fitButtons(parts); });
+    }
+    if (typeof ResizeObserver === 'undefined') {
+      window.addEventListener('resize', function () { fitButtons(parts); });
+      return;
+    }
+    let lastWidth = -1;
+    new ResizeObserver(function (entries) {
+      const width = Math.round(entries[0].contentRect.width);
+      if (width === lastWidth) return;
+      lastWidth = width;
+      fitButtons(parts);
+    }).observe(parts.container);
+  }
+
   function renderLink(parts, view, entry) {
     if (!parts.linkRow) return;
     parts.linkRow.innerHTML = '';
@@ -557,6 +597,7 @@
     // so they don't pop in and shift the page once the data arrives.
     renderButtons(parts, viewInfo.views, show);
     markSelected(parts, selectedId);
+    watchButtonFit(parts);
     renderSkeleton(container, parts.shelfHost);
 
     getData()
@@ -574,6 +615,8 @@
         if (parts.nav && parts.buttons && Object.keys(parts.buttons).length < 2) {
           parts.nav.remove();
           parts.buttons = null;
+        } else {
+          fitButtons(parts); // fewer buttons may now fit in a row
         }
         // If the starting view turned out empty, fall back to the first
         // view that has titles.
