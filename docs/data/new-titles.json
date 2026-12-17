@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:40:53.807Z",
+  "generatedAt": "2026-12-17T01:09:49.894Z",
   "lists": {
     "fiction": {
       "items": [
@@ -223,6 +223,11 @@
           "isbn": "9781913026776"
         },
         {
+          "title": "Shaken : The Rush to Execute an Innocent Man",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470714%7EILS%7E0&ps=1000",
+          "isbn": "9780385552691"
+        },
+        {
           "title": "Anxiety Reset",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470941%7EILS%7E0&ps=1000",
           "isbn": "9780241801611"
@@ -301,11 +306,6 @@
           "title": "Ice Cream Book",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470787%7EILS%7E0&ps=1000",
           "isbn": "9781668025369"
-        },
-        {
-          "title": "Grief Talking : Tales of Loss and Learning",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf1%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1470976%7EILS%7E0&ps=1000",
-          "isbn": "9781035058297"
         }
       ]
     },
