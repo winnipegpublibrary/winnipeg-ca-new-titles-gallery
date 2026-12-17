@@ -25,7 +25,11 @@
 const fs = require('fs');
 const path = require('path');
 
+// Feeds are still fetched from SirsiDynix's own hostname (the proven,
+// working source for the RSS). Every link handed to visitors is
+// rewritten to the City's public hostname instead — see publicLink().
 const ENTERPRISE_HOST = 'https://winca.ent.sirsidynix.net';
+const PUBLIC_CATALOGUE_HOST = 'https://catalogue.winnipeg.ca';
 const MAX_ITEMS = 30;
 const RETRY_PAUSE_MS = 1500;
 const REQUEST_PAUSE_MS = 500; // between sequential suffix fetches within one target
@@ -86,11 +90,10 @@ TARGETS.push(
 // Public (human-facing) catalogue results page for one month of a
 // list — same query as the RSS feed, but the normal search-results
 // path on the City's own hostname.
-const CATALOGUE_HOST = 'https://catalogue.winnipeg.ca';
 function buildCatalogueUrl(feed, suffix) {
   let qs = 'qu=' + encodeURIComponent(`"${feed.stem}${suffix}"`);
   if (feed.lm) qs += '&te=&lm=' + encodeURIComponent(feed.lm);
-  return `${CATALOGUE_HOST}/client/en_US/default/search/results?${qs}`;
+  return `${PUBLIC_CATALOGUE_HOST}/client/en_US/default/search/results?${qs}`;
 }
 
 function sleep(ms) {
@@ -140,6 +143,13 @@ function unescapeXml(str) {
     .replace(/&apos;/g, "'");
 }
 
+// Same Enterprise instance under the City's domain, same paths — only
+// the scheme+host part changes.
+function publicLink(url) {
+  if (!url) return url;
+  return url.replace(/^https?:\/\/winca\.ent\.sirsidynix\.net/i, PUBLIC_CATALOGUE_HOST);
+}
+
 function cleanTitle(t) {
   if (!t) return '';
   return t.replace(/\.\s*$/, '').trim();
@@ -172,7 +182,7 @@ function parseEntry(block) {
   const title = titleMatch ? cleanTitle(unescapeXml(titleMatch[1])) : '';
 
   const linkMatch = block.match(/<link\b[^>]*\brel="alternate"[^>]*\bhref="([^"]*)"/);
-  const link = linkMatch ? unescapeXml(linkMatch[1]) : null;
+  const link = linkMatch ? publicLink(unescapeXml(linkMatch[1])) : null;
 
   const contentMatch = block.match(/<content[^>]*>([\s\S]*?)<\/content>/);
   const rawContent = contentMatch ? contentMatch[1] : '';
