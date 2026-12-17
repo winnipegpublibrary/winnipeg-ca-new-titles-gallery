@@ -7,55 +7,102 @@
  * serves, so this uses a plain fetch() — no JSONP, no proxy, no CORS
  * workaround needed at all.
  *
- * IMPORTANT — capability change from the previous (GAS-backed) version:
- *   - Free-text search (data-list="search ...") is NOT supported. There's
- *     no live backend to run an arbitrary query against a static file.
- *   - data-only-month is NOT supported for the same reason — only the
- *     default (months=1) view, plus months=2 for graphicNovels/largeType
- *     specifically, are pre-computed by the Actions job. Both show a
- *     small "not available" message rather than silently guessing.
- *
  * Drop a container in your page:
  *   <div data-list="fiction"></div>
- * Add data-months="2" on the two shelves the Actions job pre-computes
- * that way (graphicNovels, largeType) to combine this month and last
- * month's titles. Any other value falls back to the default view.
- * Add data-height="242" to set cover height in px (default 180).
- * Add data-visible="5" to roughly size the shelf to show about that
- * many covers before scrolling is needed — approximate, since real
- * covers have varying width/height ratios unlike a fixed grid, based
- * on a typical book-cover proportion at the given height.
- * Add data-advance="single" to page one cover at a time (like
- * Springshare's native gallery) instead of the default "page" mode,
- * which advances by roughly one full visible screen's worth at once.
- * A min-height reserving the right amount of space is computed and
- * applied automatically — no need to set one by hand — unless an
- * inline min-height/height is already present on the div, which is
- * left alone.
+ *
+ * By default each gallery renders, in order:
+ *   1. a heading (the list's name)
+ *   2. the cover shelf
+ *   3. a row of period buttons ("New fiction added in November",
+ *      "...October", "...September") that switch the shelf in place
+ *   4. a "see all in the catalogue" link for the month being shown
+ *
+ * Opt-out classes on the container:
+ *   class="hide-heading"   no heading
+ *   class="hide-buttons"   no period buttons (shows the starting view only)
+ *   class="hide-link"      no catalogue link
+ * Combine as needed: class="hide-heading hide-buttons".
+ *
+ * Optional attributes:
+ *   data-title="General fiction"   heading text (default: the list's name)
+ *   data-noun="fiction"            word used in button/link text
+ *                                  ("New ___ added in November")
+ *   data-heading-level="3"         force h1–h6. By default the level is
+ *                                  worked out automatically: one deeper
+ *                                  than the nearest heading that comes
+ *                                  before the gallery on the page
+ *                                  (other galleries' own headings are
+ *                                  ignored, so back-to-back galleries
+ *                                  come out as peers). h2 if nothing
+ *                                  precedes it.
+ *   data-only-month="2"            start on last month (1, 2 or 3) instead
+ *                                  of the current one
+ *   data-months="2"                on graphicNovels/largeType only (the two
+ *                                  shelves pre-computed that way): start on
+ *                                  a combined two-month view, which also
+ *                                  gets its own button. Ignored elsewhere.
+ *   data-height="242"              cover height in px (default 180)
+ *   data-visible="5"               roughly size the shelf to show about
+ *                                  that many covers before scrolling
+ *                                  (approximate — real covers vary)
+ *   data-advance="single"          page one cover at a time instead of
+ *                                  a screenful at a time
+ *
+ * Month names on the buttons assume the library's monthly SQL job has
+ * suffix 1 = the previous calendar month (so in December, n2ew1 is
+ * November). If that ever changes, adjust MONTH_LAG below.
+ *
+ * Free-text search (data-list="search ...") is still NOT supported —
+ * there's no live backend to run an arbitrary query against.
+ *
  * Load this script after the container, or defer it.
  */
 (function () {
-  // Update this once the GitHub Pages site is live — something like
-  // https://<org-or-user>.github.io/<repo>/data/new-titles.json
   const DATA_URL = 'https://winnipegpublibrary.github.io/winnipeg-ca-new-titles-gallery/data/new-titles.json';
   const SYNDETICS_CLIENT = 'winnip';
   const DEFAULT_COVER_HEIGHT = 180;
   const GAP_PX = 12;
-  // Rough width-to-height ratio for a typical trade paperback cover,
-  // used only to estimate a "how wide should N covers roughly take
-  // up" size for data-visible — real covers vary, so this is an
-  // approximation, not an exact fit.
   const TYPICAL_COVER_ASPECT = 0.68;
+
+  // How many months back suffix 1 is from today's month. 1 means
+  // "n2ew1 = last calendar month". See header comment.
+  const MONTH_LAG = 1;
+  const TIME_ZONE = 'America/Winnipeg';
+
+  // Bootstrap 5 classes (present on winnipeg.ca) for the period
+  // buttons — the selected one is "secondary", the rest "light".
+  const BUTTON_BASE_CLASS = 'btn btn-lg mx-3 my-2 nt-period-btn';
+  const BUTTON_ACTIVE_CLASS = 'btn-secondary';
+  const BUTTON_INACTIVE_CLASS = 'btn-light';
+
+  // Default heading text and the noun used in "New ___ added in ...".
+  // Either can be overridden per gallery with data-title / data-noun.
+  const LIST_LABELS = {
+    fiction:             { title: 'Fiction', noun: 'fiction' },
+    nonfiction:          { title: 'Non-fiction', noun: 'non-fiction' },
+    biography:           { title: 'Biography', noun: 'biographies' },
+    mystery:             { title: 'Mystery', noun: 'mysteries' },
+    romance:             { title: 'Romance', noun: 'romance' },
+    scifi:               { title: 'Science fiction', noun: 'science fiction' },
+    inspirational:       { title: 'Inspirational fiction', noun: 'inspirational fiction' },
+    genFiction:          { title: 'General fiction', noun: 'general fiction' },
+    graphicNovels:       { title: 'Graphic novels', noun: 'graphic novels' },
+    largeType:           { title: 'Large type', noun: 'large type books' },
+    childrensFiction:    { title: 'Children\u2019s fiction', noun: 'children\u2019s fiction' },
+    childrensNonfiction: { title: 'Children\u2019s non-fiction', noun: 'children\u2019s non-fiction' },
+    pictureBooks:        { title: 'Picture books', noun: 'picture books' },
+    youngAdult:          { title: 'Teen', noun: 'teen books' },
+    audiobooks:          { title: 'Audiobooks', noun: 'audiobooks' },
+    dvd:                 { title: 'DVDs', noun: 'DVDs' },
+    musicCd:             { title: 'Music CDs', noun: 'music CDs' },
+    videoGames:          { title: 'Video games', noun: 'video games' },
+  };
 
   function coverUrl(isbn) {
     return 'https://secure.syndetics.com/index.aspx?isbn=' +
       isbn + '/MC.GIF&client=' + SYNDETICS_CLIENT;
   }
 
-  // Bold, simple chevrons drawn as inline SVG rather than a Unicode
-  // character or an icon font — gives control over stroke thickness
-  // (matching a "nearly fills the circle" look) and doesn't depend
-  // on any font being available on the host page.
   const CHEVRON_LEFT =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
     'stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" ' +
@@ -65,6 +112,10 @@
     'stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" ' +
     'aria-hidden="true"><polyline points="8.1 4 17.1 12 8.1 20"></polyline></svg>';
 
+  // ------------------------------------------------------------------
+  // Options
+  // ------------------------------------------------------------------
+
   function readOptions(container) {
     const heightPx = parseInt(container.getAttribute('data-height'), 10) || DEFAULT_COVER_HEIGHT;
     const visibleCount = parseInt(container.getAttribute('data-visible'), 10) || null;
@@ -72,20 +123,177 @@
     return { heightPx: heightPx, visibleCount: visibleCount, advanceMode: advanceMode };
   }
 
-  // Reserves vertical space up front so the page doesn't jump once
-  // real content (or even the skeleton) replaces whatever was there
-  // before. Left alone if the page author already set an explicit
-  // height/min-height inline, so a deliberate override isn't
-  // clobbered.
-  function applyReservedHeight(container, heightPx) {
-    if (container.style.minHeight || container.style.height) return;
-    container.style.minHeight = (heightPx + 33) + 'px';
+  function hasClass(container, name) {
+    return container.classList.contains(name);
   }
 
-  // Approximate width for N covers at the given height, using a
-  // typical cover's proportions — not exact, since real covers vary,
-  // but close enough to roughly show "about this many" before
-  // scrolling is needed.
+  // ------------------------------------------------------------------
+  // Month labels
+  // ------------------------------------------------------------------
+
+  // Today's year/month in Winnipeg, regardless of the visitor's own
+  // clock zone, so the labels flip over at local midnight on the 1st.
+  function currentYearMonth() {
+    try {
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: TIME_ZONE, year: 'numeric', month: 'numeric',
+      }).formatToParts(new Date());
+      let y = 0, m = 0;
+      parts.forEach(function (p) {
+        if (p.type === 'year') y = parseInt(p.value, 10);
+        if (p.type === 'month') m = parseInt(p.value, 10);
+      });
+      if (y && m) return { year: y, month: m - 1 };
+    } catch (e) { /* fall through to local time */ }
+    const now = new Date();
+    return { year: now.getFullYear(), month: now.getMonth() };
+  }
+
+  function monthName(suffix) {
+    const ym = currentYearMonth();
+    const d = new Date(ym.year, ym.month - (suffix - 1) - MONTH_LAG, 1);
+    return d.toLocaleString('en-CA', { month: 'long' });
+  }
+
+  // ------------------------------------------------------------------
+  // Views (which slice of data a gallery can show)
+  // ------------------------------------------------------------------
+
+  // Returns the ordered list of views this gallery offers as buttons,
+  // plus which one to start on. Data keys:
+  //   'fiction'          suffix 1
+  //   'fiction@2'        suffix 2 only
+  //   'fiction@3'        suffix 3 only
+  //   'graphicNovels:2'  suffixes 1+2 combined
+  function buildViews(container, list) {
+    const labels = LIST_LABELS[list] || { title: list, noun: 'titles' };
+    const noun = container.getAttribute('data-noun') || labels.noun;
+
+    const views = [];
+    const months = parseInt(container.getAttribute('data-months'), 10) || 1;
+    if (months === 2) {
+      views.push({
+        id: 'combined',
+        dataKey: list + ':2',
+        label: 'New ' + noun + ' added in ' + monthName(2) + ' and ' + monthName(1),
+      });
+    }
+    [1, 2, 3].forEach(function (suffix) {
+      views.push({
+        id: 'm' + suffix,
+        dataKey: suffix === 1 ? list : list + '@' + suffix,
+        label: 'New ' + noun + ' added in ' + monthName(suffix),
+        linkLabel: 'See all new ' + noun + ' added in ' + monthName(suffix) + ' in the catalogue',
+      });
+    });
+
+    let startId = views[0].id;
+    const onlyMonth = parseInt(container.getAttribute('data-only-month'), 10);
+    if (onlyMonth >= 1 && onlyMonth <= 3) startId = 'm' + onlyMonth;
+
+    return { views: views, startId: startId, noun: noun };
+  }
+
+  // ------------------------------------------------------------------
+  // Heading level
+  // ------------------------------------------------------------------
+
+  function headingLevelOf(el) {
+    const m = /^H([1-6])$/.exec(el.tagName);
+    if (m) return parseInt(m[1], 10);
+    const aria = parseInt(el.getAttribute('aria-level'), 10);
+    return aria >= 1 && aria <= 6 ? aria : null;
+  }
+
+  // One level deeper than the closest heading that comes before this
+  // gallery in the page. Headings belonging to other galleries are
+  // skipped, so several galleries in a row all end up as peers under
+  // the same section heading instead of nesting under each other.
+  function autoHeadingLevel(container) {
+    const forced = parseInt(container.getAttribute('data-heading-level'), 10);
+    if (forced >= 1 && forced <= 6) return forced;
+
+    const candidates = document.querySelectorAll('h1, h2, h3, h4, h5, h6, [role="heading"][aria-level]');
+    let nearest = null;
+    for (let i = 0; i < candidates.length; i++) {
+      const h = candidates[i];
+      if (container.contains(h)) continue;
+      if (h.closest('.nt-gallery')) continue;
+      // Only headings strictly before the gallery in document order.
+      if (!(h.compareDocumentPosition(container) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
+      nearest = h; // querySelectorAll is in document order, so keep the last match
+    }
+    if (!nearest) return 2;
+    const level = headingLevelOf(nearest);
+    return level ? Math.min(level + 1, 6) : 2;
+  }
+
+  function nextId(prefix) {
+    window.__ntGalleryIdCounter = (window.__ntGalleryIdCounter || 0) + 1;
+    return prefix + window.__ntGalleryIdCounter;
+  }
+
+  // ------------------------------------------------------------------
+  // Layout scaffolding: heading / shelf / buttons / link
+  // ------------------------------------------------------------------
+
+  function buildScaffold(container, list) {
+    const parts = { container: container };
+    container.innerHTML = '';
+    container.classList.add('nt-gallery');
+
+    const opts = readOptions(container);
+    container.style.setProperty('--nt-cover-height', opts.heightPx + 'px');
+
+    if (!hasClass(container, 'hide-heading')) {
+      const level = autoHeadingLevel(container);
+      const labels = LIST_LABELS[list] || { title: list };
+      const heading = document.createElement('h' + level);
+      heading.className = 'nt-heading';
+      heading.id = nextId('nt-heading-');
+      heading.textContent = container.getAttribute('data-title') || labels.title;
+      container.appendChild(heading);
+      parts.heading = heading;
+    }
+
+    const shelfHost = document.createElement('div');
+    shelfHost.className = 'nt-shelf-host';
+    // Reserve the shelf's height up front so nothing below jumps when
+    // covers arrive — unless the page author already set a height on
+    // the outer div by hand, which is respected as-is.
+    if (!container.style.minHeight && !container.style.height) {
+      shelfHost.style.minHeight = (opts.heightPx + 33) + 'px';
+    }
+    container.appendChild(shelfHost);
+    parts.shelfHost = shelfHost;
+
+    if (!hasClass(container, 'hide-buttons')) {
+      const nav = document.createElement('div');
+      nav.className = 'nt-period-nav';
+      nav.setAttribute('role', 'group');
+      if (parts.heading) {
+        nav.setAttribute('aria-labelledby', parts.heading.id);
+      } else {
+        nav.setAttribute('aria-label', 'Choose a month');
+      }
+      container.appendChild(nav);
+      parts.nav = nav;
+    }
+
+    if (!hasClass(container, 'hide-link')) {
+      const linkRow = document.createElement('div');
+      linkRow.className = 'nt-catalogue-link';
+      container.appendChild(linkRow);
+      parts.linkRow = linkRow;
+    }
+
+    return parts;
+  }
+
+  // ------------------------------------------------------------------
+  // Shelf
+  // ------------------------------------------------------------------
+
   function applyVisibleWidth(track, heightPx, visibleCount) {
     if (!visibleCount || visibleCount < 1) return;
     const approxCoverWidth = heightPx * TYPICAL_COVER_ASPECT;
@@ -93,18 +301,24 @@
     track.style.maxWidth = Math.round(totalWidth) + 'px';
   }
 
-  function buildShelf(container, items) {
+  function buildShelf(container, shelfHost, items) {
     const opts = readOptions(container);
-    applyReservedHeight(container, opts.heightPx);
 
-    container.innerHTML = '';
-    container.classList.add('nt-shelf-wrapper');
-    container.style.setProperty('--nt-cover-height', opts.heightPx + 'px');
+    shelfHost.innerHTML = '';
+    const wrapper = document.createElement('div');
+    wrapper.className = 'nt-shelf-wrapper';
+    shelfHost.appendChild(wrapper);
 
     const track = document.createElement('div');
     track.className = 'nt-shelf';
     applyVisibleWidth(track, opts.heightPx, opts.visibleCount);
-    container.appendChild(track);
+    wrapper.appendChild(track);
+
+    // Each render gets a token, so covers still loading from a view
+    // the visitor has already switched away from don't get appended
+    // into the new view's shelf.
+    const token = {};
+    shelfHost.__ntRenderToken = token;
 
     items.forEach(function (item) {
       const a = document.createElement('a');
@@ -116,33 +330,21 @@
       img.alt = item.title;
 
       img.onload = function () {
+        if (shelfHost.__ntRenderToken !== token) return;
         // Syndetics returns a ~1x1 placeholder GIF when it has no
-        // cover for the ISBN — drop those slides rather than show
-        // a blank/broken box.
-        if (img.naturalWidth <= 1) {
-          a.remove();
-          return;
-        }
+        // cover for the ISBN — leave those out.
+        if (img.naturalWidth <= 1) return;
         a.appendChild(img);
         track.appendChild(a);
-        updateArrows(container, track);
+        updateArrows(wrapper, track);
       };
-      img.onerror = function () {
-        // leave it out entirely
-      };
+      img.onerror = function () { /* leave it out entirely */ };
       img.src = coverUrl(item.isbn);
     });
 
-    addArrows(container, track, opts.advanceMode);
+    addArrows(wrapper, track, opts.advanceMode);
   }
 
-  // "page" mode advances by roughly one visible screen's worth of
-  // covers at once (like a streaming service's horizontal title
-  // row). "single" mode steps to the next/previous individual cover,
-  // matching Springshare's native gallery behaviour. Covers have
-  // varying width (real book covers aren't a fixed aspect ratio),
-  // so "single" mode measures actual item positions in the DOM
-  // rather than assuming a fixed width per step.
   function scrollByPage(track, direction, mode) {
     if (mode === 'single') {
       const items = Array.prototype.slice.call(track.querySelectorAll('.nt-shelf-item'));
@@ -167,9 +369,9 @@
     track.scrollBy({ left: direction * track.clientWidth * 0.9, behavior: 'smooth' });
   }
 
-  function updateArrows(container, track) {
-    const prev = container.querySelector('.nt-shelf-arrow-prev');
-    const next = container.querySelector('.nt-shelf-arrow-next');
+  function updateArrows(wrapper, track) {
+    const prev = wrapper.querySelector('.nt-shelf-arrow-prev');
+    const next = wrapper.querySelector('.nt-shelf-arrow-next');
     if (!prev || !next) return;
 
     const maxScroll = track.scrollWidth - track.clientWidth;
@@ -190,7 +392,7 @@
     setState(next, track.scrollLeft >= maxScroll - 1);
   }
 
-  function addArrows(container, track, advanceMode) {
+  function addArrows(wrapper, track, advanceMode) {
     const prev = document.createElement('button');
     prev.type = 'button';
     prev.className = 'nt-shelf-arrow nt-shelf-arrow-prev';
@@ -209,24 +411,23 @@
       scrollByPage(track, 1, advanceMode);
     });
 
-    container.insertBefore(prev, track);
-    container.appendChild(next);
+    wrapper.insertBefore(prev, track);
+    wrapper.appendChild(next);
 
     track.addEventListener('scroll', function () {
-      updateArrows(container, track);
+      updateArrows(wrapper, track);
     });
-    updateArrows(container, track);
+    updateArrows(wrapper, track);
   }
 
   const SKELETON_COUNT = 8;
 
-  function renderSkeleton(container) {
+  function renderSkeleton(container, shelfHost) {
     const opts = readOptions(container);
-    applyReservedHeight(container, opts.heightPx);
+    shelfHost.innerHTML = '';
 
-    container.innerHTML = '';
-    container.classList.add('nt-shelf-wrapper');
-    container.style.setProperty('--nt-cover-height', opts.heightPx + 'px');
+    const wrapper = document.createElement('div');
+    wrapper.className = 'nt-shelf-wrapper';
 
     const track = document.createElement('div');
     track.className = 'nt-shelf';
@@ -242,27 +443,65 @@
     spinner.setAttribute('aria-label', 'Loading new titles');
     track.appendChild(spinner);
 
-    container.appendChild(track);
+    wrapper.appendChild(track);
+    shelfHost.appendChild(wrapper);
   }
 
-  function showMessage(container, message) {
-    container.innerHTML = '';
-    container.classList.remove('nt-shelf-wrapper');
+  function showMessage(target, message) {
+    target.innerHTML = '';
     const msg = document.createElement('div');
     msg.className = 'nt-shelf-message';
     msg.textContent = message;
-    container.appendChild(msg);
+    target.appendChild(msg);
   }
 
-  // One shared fetch for the whole page, no matter how many gallery
-  // boxes are on it — the promise is cached on window (same reasoning
-  // as everything else shared this way: a classic <script> tag
-  // re-executes this whole file every time it appears on the page,
-  // so anything that needs to survive across multiple boxes/tags has
-  // to live outside this file's own closure). Every box's init() just
-  // awaits the same in-flight-or-resolved promise; the browser only
-  // ever makes one request for the data file regardless of how many
-  // shelves read from it or in what order they register.
+  // ------------------------------------------------------------------
+  // Buttons and link
+  // ------------------------------------------------------------------
+
+  function renderButtons(parts, views, onSelect) {
+    if (!parts.nav) return;
+    parts.nav.innerHTML = '';
+    parts.buttons = {};
+    views.forEach(function (view) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = BUTTON_BASE_CLASS + ' ' + BUTTON_INACTIVE_CLASS;
+      b.textContent = view.label;
+      b.setAttribute('aria-pressed', 'false');
+      b.addEventListener('click', function () { onSelect(view.id); });
+      parts.nav.appendChild(b);
+      parts.buttons[view.id] = b;
+    });
+  }
+
+  function markSelected(parts, selectedId) {
+    if (!parts.buttons) return;
+    Object.keys(parts.buttons).forEach(function (id) {
+      const b = parts.buttons[id];
+      const on = id === selectedId;
+      b.classList.toggle(BUTTON_ACTIVE_CLASS, on);
+      b.classList.toggle(BUTTON_INACTIVE_CLASS, !on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function renderLink(parts, view, entry) {
+    if (!parts.linkRow) return;
+    parts.linkRow.innerHTML = '';
+    if (!view.linkLabel || !entry || !entry.catalogueUrl) return;
+    const a = document.createElement('a');
+    a.href = entry.catalogueUrl;
+    a.textContent = view.linkLabel;
+    parts.linkRow.appendChild(a);
+  }
+
+  // ------------------------------------------------------------------
+  // Data
+  // ------------------------------------------------------------------
+
+  // One shared fetch for the whole page, cached on window because each
+  // <script> tag re-executes this file in its own closure.
   function getData() {
     if (!window.__ntGalleryDataPromise) {
       window.__ntGalleryDataPromise = fetch(DATA_URL, { cache: 'no-store' })
@@ -274,66 +513,87 @@
     return window.__ntGalleryDataPromise;
   }
 
-  // Works out which key to look up in the fetched data's `lists`
-  // object for a given box's data-* attributes, or flags that this
-  // box is asking for something the static-file approach can't
-  // provide at all (free-text search, or an isolated single month).
-  function resolveSpec(container) {
-    const list = container.getAttribute('data-list') || 'fiction';
-    const onlyMonth = container.getAttribute('data-only-month');
-
-    if (list.toLowerCase().indexOf('search ') === 0) {
-      return { unsupported: 'Custom search galleries aren\u2019t available right now.' };
-    }
-    if (onlyMonth) {
-      return { unsupported: 'This view isn\u2019t available right now.' };
-    }
-
-    const months = parseInt(container.getAttribute('data-months'), 10) || 1;
-    if (months > 1) {
-      // Only graphicNovels/largeType are pre-computed at months=2 by
-      // the Actions job — anything else falls back to the plain key.
-      return { key: list + ':' + months, fallbackKey: list };
-    }
-    return { key: list };
-  }
-
-  function applyFromData(container, data) {
-    const spec = resolveSpec(container);
-    if (spec.unsupported) {
-      showMessage(container, spec.unsupported);
-      return;
-    }
-
+  function entryFor(data, key) {
     const lists = (data && data.lists) || {};
-    const entry = lists[spec.key] || (spec.fallbackKey && lists[spec.fallbackKey]);
-
-    if (!entry || !entry.items || !entry.items.length) {
-      showMessage(container, 'No new titles available right now.');
-      return;
-    }
-    buildShelf(container, entry.items);
+    const entry = lists[key];
+    return entry && entry.items && entry.items.length ? entry : null;
   }
+
+  // ------------------------------------------------------------------
+  // Init
+  // ------------------------------------------------------------------
 
   function init(container) {
-    renderSkeleton(container);
+    const list = container.getAttribute('data-list') || 'fiction';
+
+    if (list.toLowerCase().indexOf('search ') === 0) {
+      showMessage(container, 'Custom search galleries aren\u2019t available right now.');
+      return;
+    }
+
+    const parts = buildScaffold(container, list);
+    const viewInfo = buildViews(container, list);
+    let selectedId = viewInfo.startId;
+    let loadedData = null;
+
+    function show(id) {
+      selectedId = id;
+      markSelected(parts, id);
+      if (!loadedData) return; // first render happens once data arrives
+
+      const view = viewInfo.views.filter(function (v) { return v.id === id; })[0];
+      const entry = entryFor(loadedData, view.dataKey);
+      renderLink(parts, view, entry);
+      if (!entry) {
+        showMessage(parts.shelfHost, 'No new titles available right now.');
+        return;
+      }
+      buildShelf(container, parts.shelfHost, entry.items);
+    }
+
+    // Buttons go in straight away (labels don't depend on the data),
+    // so they don't pop in and shift the page once the data arrives.
+    renderButtons(parts, viewInfo.views, show);
+    markSelected(parts, selectedId);
+    renderSkeleton(container, parts.shelfHost);
+
     getData()
       .then(function (data) {
-        applyFromData(container, data);
+        loadedData = data;
+        // Drop buttons for views that have nothing in them (e.g. a
+        // sparse shelf with an empty month, or a combined view that
+        // isn't pre-computed for this list).
+        viewInfo.views.forEach(function (view) {
+          if (!entryFor(data, view.dataKey) && parts.buttons && parts.buttons[view.id]) {
+            parts.buttons[view.id].remove();
+            delete parts.buttons[view.id];
+          }
+        });
+        if (parts.nav && parts.buttons && Object.keys(parts.buttons).length < 2) {
+          parts.nav.remove();
+          parts.buttons = null;
+        }
+        // If the starting view turned out empty, fall back to the first
+        // view that has titles.
+        const startView = viewInfo.views.filter(function (v) { return v.id === selectedId; })[0];
+        if (!entryFor(data, startView.dataKey)) {
+          const firstWithData = viewInfo.views.filter(function (v) { return entryFor(data, v.dataKey); })[0];
+          if (firstWithData) selectedId = firstWithData.id;
+        }
+        show(selectedId);
       })
       .catch(function (err) {
-        showMessage(container, 'Book gallery is temporarily unavailable.');
+        if (parts.nav) parts.nav.remove();
+        if (parts.linkRow) parts.linkRow.remove();
+        showMessage(parts.shelfHost, 'Book gallery is temporarily unavailable.');
         console.error('Book gallery data fetch failed:', err);
       });
   }
 
   document.querySelectorAll('[data-list]').forEach(function (container) {
-    // A second (or third...) script-tag inclusion on the same page
-    // re-runs this whole file, and querySelectorAll matches every
-    // matching div currently on the page — including ones an earlier
-    // run already initialized. Without this guard, an already-loaded
-    // shelf gets init() called on it again, stacking duplicate
-    // covers instead of cleanly replacing them.
+    // A second script tag on the same page re-runs this whole file and
+    // re-matches every gallery div — this guard keeps an already-built
+    // gallery from being built again.
     if (container.dataset.ntInitialized) return;
     container.dataset.ntInitialized = 'true';
     init(container);
