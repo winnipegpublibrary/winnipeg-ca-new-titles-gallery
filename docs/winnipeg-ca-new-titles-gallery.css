@@ -1,13 +1,36 @@
-/* Outer element (the one placed directly in page HTML). Laid out as
-   a row of [prev button][scrolling track][next button] side by side
-   in normal flex flow — this is what keeps the buttons genuinely
+/* Outer element (the div placed directly in page HTML). Holds, in
+   order: heading, shelf, period buttons, catalogue link. The cover
+   height custom property lives here (set per-instance from
+   data-height) and is inherited by everything inside — so don't
+   redeclare it on any inner element, or it'll override data-height. */
+.nt-gallery {
+  --nt-cover-height: 180px;
+}
+
+/* Row of [prev button][scrolling track][next button] side by side in
+   normal flex flow — this is what keeps the arrow buttons genuinely
    outside the cover area rather than overlapping it, since they're
    never absolutely positioned on top of anything. */
 .nt-shelf-wrapper {
   display: flex;
   align-items: center;
   gap: 4px;
-  --nt-cover-height: 180px; /* overridden per-instance via data-height */
+}
+
+/* Period buttons ("New fiction added in November" etc.). The buttons
+   themselves are styled by the site's Bootstrap classes; this only
+   lays out the row. */
+.nt-period-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* "See all ... in the catalogue" link. A fixed line of height is
+   reserved so the page doesn't shift when the link fills in. */
+.nt-catalogue-link {
+  min-height: 1.5em;
+  margin: 4px 0 0;
 }
 
 /* The actual horizontally-scrolling strip. Native scrollbar is
