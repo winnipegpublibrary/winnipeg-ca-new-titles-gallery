@@ -100,6 +100,14 @@
     videoGames:          { title: 'Video games', noun: 'video games' },
   };
 
+  // Catalogue links in the data may still use SirsiDynix's own hostname
+  // (older data files did). Send visitors to the City's hostname
+  // instead — same Enterprise instance, same paths.
+  function publicLink(url) {
+    if (!url) return url;
+    return url.replace(/^https?:\/\/winca\.ent\.sirsidynix\.net/i, 'https://catalogue.winnipeg.ca');
+  }
+
   function coverUrl(isbn) {
     return 'https://secure.syndetics.com/index.aspx?isbn=' +
       isbn + '/MC.GIF&client=' + SYNDETICS_CLIENT;
@@ -324,7 +332,7 @@
 
     items.forEach(function (item) {
       const a = document.createElement('a');
-      a.href = item.link;
+      a.href = publicLink(item.link);
       a.className = 'nt-shelf-item';
       a.title = item.title;
 
@@ -533,7 +541,7 @@
     parts.linkRow.innerHTML = '';
     if (!view.linkLabel || !entry || !entry.catalogueUrl) return;
     const a = document.createElement('a');
-    a.href = entry.catalogueUrl;
+    a.href = publicLink(entry.catalogueUrl);
     a.textContent = view.linkLabel;
     parts.linkRow.appendChild(a);
   }
