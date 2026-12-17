@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:28:22.013Z",
+  "generatedAt": "2026-12-17T19:26:06.362Z",
   "lists": {
     "fiction": {
       "items": [
@@ -1174,11 +1174,6 @@
           "isbn": "9798217061273"
         },
         {
-          "title": "I only shout so you can hear me",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468395%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781668061473"
-        },
-        {
           "title": "Voice of a century : the life and artistry of Marian Anderson",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468450%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9780593652671"
@@ -1187,6 +1182,11 @@
           "title": "Countertenor",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468601%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9780374614669"
+        },
+        {
+          "title": "I only shout so you can hear me",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468395%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781668061473"
         },
         {
           "title": "Nine grudges : the spiteful origins of the happiest dyke on earth : a memoir",
@@ -1224,6 +1224,11 @@
           "isbn": "9781400255177"
         },
         {
+          "title": "My damage : the story of a punk rock survivor",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468317%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9780306825804"
+        },
+        {
           "title": "Buddy Guy : the life of \"the legend\" and a story of the Chicago blues",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468362%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781635768954"
@@ -1232,11 +1237,6 @@
           "title": "Showbiz! : my life as a middle-aged man",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468438%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781668053706"
-        },
-        {
-          "title": "My damage : the story of a punk rock survivor",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468317%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9780306825804"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ewnf2%22&te=&lm=BIOGRAPHY"
@@ -1554,14 +1554,14 @@
           "isbn": "9781454968580"
         },
         {
-          "title": "A private investigation",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465291%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781454968665"
-        },
-        {
           "title": "Blood bound : unlacing secret ties",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465772%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9781778490408"
+        },
+        {
+          "title": "A private investigation",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465291%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781454968665"
         },
         {
           "title": "Le mal en personne",
@@ -1619,11 +1619,6 @@
           "isbn": "9781454968603"
         },
         {
-          "title": "The butler",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465381%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9798347009268"
-        },
-        {
           "title": "The last cat",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465390%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9781773241715"
@@ -1632,6 +1627,11 @@
           "title": "A taste for murder : a novel",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465796%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9798892427548"
+        },
+        {
+          "title": "The butler",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465381%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9798347009268"
         },
         {
           "title": "Le dossier 1569",
@@ -1944,9 +1944,9 @@
           "isbn": "9782898762383"
         },
         {
-          "title": "Genesis : a novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468102%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9798217374861"
+          "title": "A Christmas truce",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468191%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781835262016"
         },
         {
           "title": "A curse for Christmas past",
@@ -2713,14 +2713,14 @@
           "isbn": "9782897117993"
         },
         {
-          "title": "Copilotes",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466959%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9782898510014"
-        },
-        {
           "title": "Betrayal",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468186%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781420158144"
+        },
+        {
+          "title": "Copilotes",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466959%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9782898510014"
         },
         {
           "title": "The talisman",
@@ -3652,9 +3652,9 @@
           "isbn": "9798217414222"
         },
         {
-          "title": "Merry Christmas, you filthy animal [large print edition]",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465948%7EILS%7E0&ps=1000",
-          "isbn": "9781420537215"
+          "title": "The Irish goodbye [large print edition] : a novel",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465943%7EILS%7E0&ps=1000",
+          "isbn": "9781420538953"
         },
         {
           "title": "The hollow [large print edition]",
@@ -3662,9 +3662,9 @@
           "isbn": "9780316612586"
         },
         {
-          "title": "The Irish goodbye [large print edition] : a novel",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465943%7EILS%7E0&ps=1000",
-          "isbn": "9781420538953"
+          "title": "Merry Christmas, you filthy animal [large print edition]",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465948%7EILS%7E0&ps=1000",
+          "isbn": "9781420537215"
         },
         {
           "title": "Queen of Lombard Street [large print edition] : a novel",
@@ -3862,6 +3862,11 @@
           "isbn": "9780593461563"
         },
         {
+          "title": "The big bully",
+          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467983%7EILS%7E0&ps=1000",
+          "isbn": "9780593601587"
+        },
+        {
           "title": "At the flea market",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467966%7EILS%7E0&ps=1000",
           "isbn": "9798347112272"
@@ -3870,11 +3875,6 @@
           "title": "The Beijing burglar",
           "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467978%7EILS%7E0&ps=1000",
           "isbn": "9781250363855"
-        },
-        {
-          "title": "The big bully",
-          "link": "https://winca.ent.sirsidynix.net/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467983%7EILS%7E0&ps=1000",
-          "isbn": "9780593601587"
         },
         {
           "title": "The Cogsworths",
