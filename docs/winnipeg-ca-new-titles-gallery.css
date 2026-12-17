@@ -17,13 +17,25 @@
   gap: 4px;
 }
 
-/* Period buttons ("New fiction added in November" etc.). The buttons
-   themselves are styled by the site's Bootstrap classes; this only
-   lays out the row. */
+/* Period buttons ("New fiction added in November" etc.). Colours come
+   from the site's Bootstrap classes; this keeps them on ONE line: the
+   row never wraps, each button gets an equal share of the width, and
+   if space is tight the text wraps inside the button instead of a
+   button dropping to a second row. */
 .nt-period-nav {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.nt-period-nav .nt-period-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+  white-space: normal;
+  line-height: 1.25;
 }
 
 /* "See all ... in the catalogue" link. A fixed line of height is
