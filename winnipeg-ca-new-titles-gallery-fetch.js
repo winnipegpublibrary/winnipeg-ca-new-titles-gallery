@@ -60,14 +60,38 @@ const FEEDS = {
   videoGames:  { stem: 'n2ewgm' },
 };
 
-// Which (key, months) combinations to actually fetch. Mirrors the GAS
-// proxy's REFRESH_TARGETS: the default view for every list, plus the
-// two known-sparse shelves also get a months=2 merged version.
-const TARGETS = Object.keys(FEEDS).map((key) => ({ key, months: 1 }))
-  .concat([
-    { key: 'graphicNovels', months: 2 },
-    { key: 'largeType', months: 2 },
-  ]);
+// Which views to actually fetch. Output keys:
+//   'fiction'          -> suffix 1 only (the default view)
+//   'fiction@2'        -> suffix 2 only (last month, for the period buttons)
+//   'fiction@3'        -> suffix 3 only (two months back)
+//   'graphicNovels:2'  -> suffixes 1+2 merged, deduped by ISBN — only
+//                         pre-computed for the two known-sparse shelves
+// Single-month entries also carry a catalogueUrl (the matching
+// public results page), which the widget shows as a "see all" link.
+const TARGETS = [];
+Object.keys(FEEDS).forEach((key) => {
+  [1, 2, 3].forEach((suffix) => {
+    TARGETS.push({
+      outputKey: suffix === 1 ? key : `${key}@${suffix}`,
+      key,
+      suffixes: [suffix],
+    });
+  });
+});
+TARGETS.push(
+  { outputKey: 'graphicNovels:2', key: 'graphicNovels', suffixes: [1, 2] },
+  { outputKey: 'largeType:2', key: 'largeType', suffixes: [1, 2] },
+);
+
+// Public (human-facing) catalogue results page for one month of a
+// list — same query as the RSS feed, but the normal search-results
+// path on the City's own hostname.
+const CATALOGUE_HOST = 'https://catalogue.winnipeg.ca';
+function buildCatalogueUrl(feed, suffix) {
+  let qs = 'qu=' + encodeURIComponent(`"${feed.stem}${suffix}"`);
+  if (feed.lm) qs += '&te=&lm=' + encodeURIComponent(feed.lm);
+  return `${CATALOGUE_HOST}/client/en_US/default/search/results?${qs}`;
+}
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -174,13 +198,13 @@ async function fetchAndParse(url) {
   return items;
 }
 
-async function fetchMerged(feed, months) {
+async function fetchMerged(feed, suffixes) {
   const seen = new Set();
   const merged = [];
 
-  for (let suffix = 1; suffix <= months && merged.length < MAX_ITEMS; suffix++) {
-    if (suffix > 1) await sleep(REQUEST_PAUSE_MS);
-    const items = await fetchAndParse(buildFeedUrl(feed, suffix));
+  for (let i = 0; i < suffixes.length && merged.length < MAX_ITEMS; i++) {
+    if (i > 0) await sleep(REQUEST_PAUSE_MS);
+    const items = await fetchAndParse(buildFeedUrl(feed, suffixes[i]));
     for (const item of items) {
       if (merged.length >= MAX_ITEMS) break;
       if (seen.has(item.isbn)) continue;
@@ -199,13 +223,14 @@ async function main() {
 
   for (let i = 0; i < TARGETS.length; i++) {
     if (i > 0) await sleep(TARGET_PAUSE_MS);
-    const { key, months } = TARGETS[i];
-    const outputKey = months > 1 ? `${key}:${months}` : key;
+    const { outputKey, key, suffixes } = TARGETS[i];
     const feed = FEEDS[key];
 
     try {
-      const items = await fetchMerged(feed, months);
-      lists[outputKey] = { items };
+      const items = await fetchMerged(feed, suffixes);
+      const entry = { items };
+      if (suffixes.length === 1) entry.catalogueUrl = buildCatalogueUrl(feed, suffixes[0]);
+      lists[outputKey] = entry;
       status.targets.push({ key: outputKey, ok: true, itemCount: items.length });
       console.log(`OK   ${outputKey}: ${items.length} items`);
     } catch (err) {
