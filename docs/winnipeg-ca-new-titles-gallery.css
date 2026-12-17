@@ -5,6 +5,10 @@
    redeclare it on any inner element, or it'll override data-height. */
 .nt-gallery {
   --nt-cover-height: 180px;
+  /* Space between stacked galleries (same as Bootstrap's mb-5). A
+     Bootstrap margin class on the div, e.g. class="mb-3", still wins,
+     since Bootstrap's utilities are !important. */
+  margin-bottom: 3rem;
 }
 
 /* Row of [prev button][scrolling track][next button] side by side in
@@ -18,10 +22,13 @@
 }
 
 /* Period buttons ("New fiction added in November" etc.). Colours come
-   from the site's Bootstrap classes; this keeps them on ONE line: the
-   row never wraps, each button gets an equal share of the width, and
-   if space is tight the text wraps inside the button instead of a
-   button dropping to a second row. */
+   from the site's Bootstrap classes. Two layouts:
+     - row (default): side by side, equal widths, each label on one line
+     - stacked: one button per line, full width
+   The script switches to stacked (adds .nt-period-nav--stacked) as soon
+   as any label stops fitting on one line in the row, and back again
+   when there's room — based on the gallery's own width, so it works in
+   narrow sidebars and boxes on desktop as well as on phones. */
 .nt-period-nav {
   display: flex;
   flex-wrap: nowrap;
@@ -34,8 +41,18 @@
   flex: 1 1 0;
   min-width: 0;
   margin: 0;
-  white-space: normal;
+  white-space: nowrap;
   line-height: 1.25;
+}
+
+.nt-period-nav--stacked {
+  flex-direction: column;
+}
+
+.nt-period-nav--stacked .nt-period-btn {
+  flex: 0 0 auto;
+  width: 100%;
+  white-space: normal; /* only matters on extremely narrow screens */
 }
 
 /* "See all ... in the catalogue" link. A fixed line of height is
