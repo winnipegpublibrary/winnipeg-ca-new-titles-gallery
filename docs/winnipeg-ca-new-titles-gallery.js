@@ -71,7 +71,9 @@
 
   // Bootstrap 5 classes (present on winnipeg.ca) for the period
   // buttons — the selected one is "secondary", the rest "light".
-  const BUTTON_BASE_CLASS = 'btn btn-lg mx-3 my-2 nt-period-btn';
+  // Spacing and sizing come from the gallery's own CSS (.nt-period-nav),
+  // which keeps all the buttons on one line.
+  const BUTTON_BASE_CLASS = 'btn nt-period-btn';
   const BUTTON_ACTIVE_CLASS = 'btn-secondary';
   const BUTTON_INACTIVE_CLASS = 'btn-light';
 
