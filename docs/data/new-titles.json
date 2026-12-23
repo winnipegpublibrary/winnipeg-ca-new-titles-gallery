@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:53:41.457Z",
+  "generatedAt": "2026-12-23T20:16:12.072Z",
   "lists": {
     "fiction": {
       "items": [
@@ -254,19 +254,24 @@
           "isbn": "9782253109341"
         },
         {
-          "title": "All we have left",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466377%7EILS%7E0&ps=1000",
-          "isbn": "9781835417591"
-        },
-        {
           "title": "Just above my head : a novel",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468199%7EILS%7E0&ps=1000",
           "isbn": "9798217010431"
         },
         {
+          "title": "All we have left",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466377%7EILS%7E0&ps=1000",
+          "isbn": "9781835417591"
+        },
+        {
           "title": "The man in the watch still visits me at night",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466395%7EILS%7E0&ps=1000",
           "isbn": "9781968043261"
+        },
+        {
+          "title": "The photonic effect",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468206%7EILS%7E0&ps=1000",
+          "isbn": "9781668083796"
         },
         {
           "title": "Christmas at the Ritz",
@@ -277,11 +282,6 @@
           "title": "Everything she wanted",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468221%7EILS%7E0&ps=1000",
           "isbn": "9781997918141"
-        },
-        {
-          "title": "The photonic effect",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468206%7EILS%7E0&ps=1000",
-          "isbn": "9781668083796"
         },
         {
           "title": "Crucible of secrets",
@@ -299,14 +299,14 @@
           "isbn": "9781628863000"
         },
         {
-          "title": "Les ravisseuses : roman",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466978%7EILS%7E0&ps=1000",
-          "isbn": "9782896983476"
-        },
-        {
           "title": "L'alliance de la libert&eacute;",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466952%7EILS%7E0&ps=1000",
           "isbn": "9782898481611"
+        },
+        {
+          "title": "Amour sur des flots agit&eacute;s",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466953%7EILS%7E0&ps=1000",
+          "isbn": "9782898672682"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ew2%22"
@@ -444,14 +444,14 @@
           "isbn": "9782760994966"
         },
         {
-          "title": "Cantaloupe! : stories",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465804%7EILS%7E0&ps=1000",
-          "isbn": "9781997534273"
-        },
-        {
           "title": "Too cold for comfort",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465273%7EILS%7E0&ps=1000",
           "isbn": "9781538759288"
+        },
+        {
+          "title": "Cantaloupe! : stories",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465804%7EILS%7E0&ps=1000",
+          "isbn": "9781997534273"
         },
         {
           "title": "Courting Miss Lancaster",
@@ -669,11 +669,6 @@
           "isbn": "9781583228944"
         },
         {
-          "title": "You're Not Overthinking It",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467755%7EILS%7E0&ps=1000",
-          "isbn": "9780063483200"
-        },
-        {
           "title": "All Hypnosis Is Self-Hypnosis",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467194%7EILS%7E0&ps=1000",
           "isbn": "9781969905100"
@@ -687,6 +682,11 @@
           "title": "New Functional Training for Sports",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467561%7EILS%7E0&ps=1000",
           "isbn": "9781718244573"
+        },
+        {
+          "title": "You're Not Overthinking It",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467755%7EILS%7E0&ps=1000",
+          "isbn": "9780063483200"
         },
         {
           "title": "Barbarossa Through German Eyes: the Biggest Invasion in History",
@@ -789,14 +789,14 @@
           "isbn": "9781915359193"
         },
         {
-          "title": "Spain: Seville",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465185%7EILS%7E0&ps=1000",
-          "isbn": "9781804693896"
-        },
-        {
           "title": "Germany",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465192%7EILS%7E0&ps=1000",
           "isbn": "9781835296332"
+        },
+        {
+          "title": "Spain: Seville",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465185%7EILS%7E0&ps=1000",
+          "isbn": "9781804693896"
         },
         {
           "title": "Between East and West : Across the Borderlands of Europe",
@@ -819,14 +819,14 @@
           "isbn": "9781835295533"
         },
         {
-          "title": "Fodor's U. S. and British Virgin Islands",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465179%7EILS%7E0&ps=1000",
-          "isbn": "9781640979611"
-        },
-        {
           "title": "Thoughtful Learning Advantage : 12 Essential Skills for Student Success and Well-Being",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466152%7EILS%7E0&ps=1000",
           "isbn": "9781550599930"
+        },
+        {
+          "title": "Fodor's U. S. and British Virgin Islands",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465179%7EILS%7E0&ps=1000",
+          "isbn": "9781640979611"
         },
         {
           "title": "Colorado",
@@ -834,14 +834,14 @@
           "isbn": "9798886471946"
         },
         {
-          "title": "Mes couleurs &agrave; table",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465324%7EILS%7E0&ps=1000",
-          "isbn": "9782898760822"
-        },
-        {
           "title": "Rough guides. Peru",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465225%7EILS%7E0&ps=1000",
           "isbn": "9781835295281"
+        },
+        {
+          "title": "Mes couleurs &agrave; table",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465324%7EILS%7E0&ps=1000",
+          "isbn": "9782898760822"
         },
         {
           "title": "Fodor's Infocus Turks and Caicos",
@@ -909,11 +909,6 @@
           "isbn": "9782897129514"
         },
         {
-          "title": "Alaska",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465235%7EILS%7E0&ps=1000",
-          "isbn": "9781839054396"
-        },
-        {
           "title": "Norway",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465198%7EILS%7E0&ps=1000",
           "isbn": "9781839054860"
@@ -922,6 +917,11 @@
           "title": "Rough guides. Brazil",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465224%7EILS%7E0&ps=1000",
           "isbn": "9781835295274"
+        },
+        {
+          "title": "Alaska",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465235%7EILS%7E0&ps=1000",
+          "isbn": "9781839054396"
         },
         {
           "title": "Frommer's Paris",
@@ -1144,14 +1144,14 @@
           "isbn": "9782761968089"
         },
         {
-          "title": "Will and attention : a memoir",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468343%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9780385551571"
-        },
-        {
           "title": "Mon p&egrave;re, Mom et moi : le r&eacute;cit in&eacute;dit de la fille de Maurice Boucher",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467895%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9782761964944"
+        },
+        {
+          "title": "Will and attention : a memoir",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468343%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9780385551571"
         },
         {
           "title": "The great Gambon : Michael Gambon in his own words (and others)",
@@ -1194,14 +1194,14 @@
           "isbn": "9780593803592"
         },
         {
-          "title": "The golden bracelet : a memoir of growing up in 1930s Syria",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468385%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781834210353"
-        },
-        {
           "title": "Frankly",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468378%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781035040230"
+        },
+        {
+          "title": "The golden bracelet : a memoir of growing up in 1930s Syria",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468385%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781834210353"
         },
         {
           "title": "Carroll Shelby : the authorized biography",
@@ -1224,14 +1224,14 @@
           "isbn": "9780306825804"
         },
         {
-          "title": "Buddy Guy : the life of \"the legend\" and a story of the Chicago blues",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468362%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781635768954"
-        },
-        {
           "title": "Showbiz! : my life as a middle-aged man",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468438%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781668053706"
+        },
+        {
+          "title": "Buddy Guy : the life of \"the legend\" and a story of the Chicago blues",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468362%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9781635768954"
         },
         {
           "title": "All the queen's men : power, ambition, and the making of Elizabeth I",
@@ -1459,14 +1459,14 @@
           "isbn": "9781847247919"
         },
         {
-          "title": "A game of sorrows",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466386%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781849162449"
-        },
-        {
           "title": "The faithful",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466384%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9781773901985"
+        },
+        {
+          "title": "A game of sorrows",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466386%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781849162449"
         },
         {
           "title": "Death by red velvet latte",
@@ -1514,24 +1514,24 @@
           "isbn": "9781250214362"
         },
         {
-          "title": "Off the mark",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465397%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781773241739"
-        },
-        {
           "title": "Le sixi&egrave;me sens",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465362%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9782357209794"
         },
         {
-          "title": "Les derniers mandarins",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465350%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9782898114366"
+          "title": "Off the mark",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465397%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781773241739"
         },
         {
           "title": "La biblioth&egrave;que secr&egrave;te",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465341%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9782898114618"
+        },
+        {
+          "title": "Les derniers mandarins",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465350%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9782898114366"
         },
         {
           "title": "Le code de Katharina",
@@ -1644,9 +1644,9 @@
           "isbn": "9781454968641"
         },
         {
-          "title": "A field guide to death and deceit",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465782%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9798892426794"
+          "title": "Luck and judgement",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465286%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781454968566"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ew3%22&te=&lm=MYSTERY"
@@ -1894,14 +1894,14 @@
           "isbn": "9782897927790"
         },
         {
-          "title": "L'inconnue d&eacute;sargent&eacute;e",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466979%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9782898672835"
-        },
-        {
           "title": "Le grand amour de ma prochaine vie",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466966%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9782898761560"
+        },
+        {
+          "title": "L'inconnue d&eacute;sargent&eacute;e",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466979%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9782898672835"
         },
         {
           "title": "Ouvre les yeux et regarde les &eacute;toiles",
@@ -1934,14 +1934,14 @@
           "isbn": "9781454965794"
         },
         {
-          "title": "Bad boy era",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466378%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781335219978"
-        },
-        {
           "title": "Sous les projecteurs",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466955%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9782897928520"
+        },
+        {
+          "title": "Bad boy era",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466378%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781335219978"
         },
         {
           "title": "Genesis : a novel",
@@ -1984,6 +1984,11 @@
           "isbn": "9781668250419"
         },
         {
+          "title": "A fall to remember",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465257%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781837006144"
+        },
+        {
           "title": "Assez pour &ecirc;tre aim&eacute;e",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465340%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9782898322945"
@@ -1992,11 +1997,6 @@
           "title": "I haunt it that way",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465812%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9781335507402"
-        },
-        {
-          "title": "A fall to remember",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465257%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781837006144"
         },
         {
           "title": "Awkwardly ever after : a novel",
@@ -2019,14 +2019,14 @@
           "isbn": "9781464293672"
         },
         {
-          "title": "Day break",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465958%7EILS%7E0&lm=ROMANCE&ps=1000",
-          "isbn": "9781638933755"
-        },
-        {
           "title": "Spellstruck : a novel",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465826%7EILS%7E0&lm=ROMANCE&ps=1000",
           "isbn": "9781668215241"
+        },
+        {
+          "title": "Day break",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465958%7EILS%7E0&lm=ROMANCE&ps=1000",
+          "isbn": "9781638933755"
         },
         {
           "title": "The stopover",
@@ -2269,11 +2269,6 @@
           "isbn": "9798217298853"
         },
         {
-          "title": "Bones of jade, flesh like ice : a novel",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468105%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9780593834084"
-        },
-        {
           "title": "Charon's claw",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468107%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9798217298846"
@@ -2282,6 +2277,11 @@
           "title": "An empire in the clouds",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468112%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9781835414941"
+        },
+        {
+          "title": "Bones of jade, flesh like ice : a novel",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468105%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9780593834084"
         },
         {
           "title": "Daughters of the wind : a mythic fantasy",
@@ -2364,11 +2364,6 @@
           "isbn": "9780345412966"
         },
         {
-          "title": "The quantum dawn",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465292%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781837862207"
-        },
-        {
           "title": "Nightfall : and other stories",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465815%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9780593357460"
@@ -2384,6 +2379,11 @@
           "isbn": "9781834210261"
         },
         {
+          "title": "The quantum dawn",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465292%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781837862207"
+        },
+        {
           "title": "Ringworld's children",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465301%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9780765396594"
@@ -2394,14 +2394,14 @@
           "isbn": "9780156881500"
         },
         {
-          "title": "On Spec 2026 : new Canadian literature of the fantastic",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465398%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781998273720"
-        },
-        {
           "title": "Between tides &amp; thunder",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465248%7EILS%7E0&lm=SCIFI&ps=1000",
           "isbn": "9798347127887"
+        },
+        {
+          "title": "The carousel of forgotten places",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465773%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781836730392"
         },
         {
           "title": "The haunted librarian",
@@ -2414,9 +2414,9 @@
           "isbn": "9781638493990"
         },
         {
-          "title": "The carousel of forgotten places",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465773%7EILS%7E0&lm=SCIFI&ps=1000",
-          "isbn": "9781836730392"
+          "title": "On Spec 2026 : new Canadian literature of the fantastic",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465398%7EILS%7E0&lm=SCIFI&ps=1000",
+          "isbn": "9781998273720"
         },
         {
           "title": "Beyond the rift",
@@ -2693,14 +2693,14 @@
           "isbn": "9798217434749"
         },
         {
-          "title": "L'&eacute;t&eacute; de tous les feux",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466969%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9782897117993"
-        },
-        {
           "title": "Betrayal",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468186%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781420158144"
+        },
+        {
+          "title": "L'&eacute;t&eacute; de tous les feux",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466969%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9782897117993"
         },
         {
           "title": "Grotesque",
@@ -2733,16 +2733,6 @@
           "isbn": "9782898512773"
         },
         {
-          "title": "A very special episode : a novel",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466404%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9780593597507"
-        },
-        {
-          "title": "Les grues volent vers le sud",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466967%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9782925416890"
-        },
-        {
           "title": "L&aacute;z&aacute;r : a novel",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466394%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781668200551"
@@ -2756,6 +2746,16 @@
           "title": "Hungered : a novel",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468196%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781250496508"
+        },
+        {
+          "title": "Les grues volent vers le sud",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466967%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9782925416890"
+        },
+        {
+          "title": "A very special episode : a novel",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466404%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9780593597507"
         },
         {
           "title": "The turning of Sally-Mae : an African horror novel",
@@ -2878,14 +2878,14 @@
           "isbn": "9781997534273"
         },
         {
-          "title": "Rooted",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465400%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9781250781529"
-        },
-        {
           "title": "Best Canadian stories 2027",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465378%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781771967426"
+        },
+        {
+          "title": "Rooted",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465400%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9781250781529"
         },
         {
           "title": "Souches : roman",
@@ -2908,14 +2908,14 @@
           "isbn": "9782898222368"
         },
         {
-          "title": "Le courage des oiseaux lents : nouvelles",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465349%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9782925452317"
-        },
-        {
           "title": "&Ccedil;a aurait pu &ecirc;tre un film",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465342%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9782898222610"
+        },
+        {
+          "title": "Le courage des oiseaux lents : nouvelles",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465349%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9782925452317"
         },
         {
           "title": "Arturo's island : a novel",
@@ -2928,14 +2928,14 @@
           "isbn": "9782226328830"
         },
         {
-          "title": "Nightjar : stories",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465394%7EILS%7E0&lm=GENFICTION&ps=1000",
-          "isbn": "9780812994025"
-        },
-        {
           "title": "It's all coming back to me now : a novel",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465387%7EILS%7E0&lm=GENFICTION&ps=1000",
           "isbn": "9781771864343"
+        },
+        {
+          "title": "Nightjar : stories",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465394%7EILS%7E0&lm=GENFICTION&ps=1000",
+          "isbn": "9780812994025"
         },
         {
           "title": "La po&eacute;tesse : r&eacute;cit",
@@ -3173,11 +3173,6 @@
           "isbn": "9782413092094"
         },
         {
-          "title": "Green Lantern. Vol. 2, Love and war",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466388%7EILS%7E0&ps=1000",
-          "isbn": "9781799500506"
-        },
-        {
           "title": "Les L?egendaires, missions. 9, La bague au doigt",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468077%7EILS%7E0&ps=1000",
           "isbn": "9782413088462"
@@ -3186,6 +3181,11 @@
           "title": "Les L?egendaires, missions. 8, La biblioth?eque de Marq-Tapahj",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468079%7EILS%7E0&ps=1000",
           "isbn": "9782413082330"
+        },
+        {
+          "title": "Green Lantern. Vol. 2, Love and war",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466388%7EILS%7E0&ps=1000",
+          "isbn": "9781799500506"
         },
         {
           "title": "Welcome back, Alice. 6",
@@ -3228,14 +3228,14 @@
           "isbn": "9781974720859"
         },
         {
-          "title": "Fangs and all",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467993%7EILS%7E0&ps=1000",
-          "isbn": "9780593327104"
-        },
-        {
           "title": "Green Lantern. Vol. 5, Fractured spectrum",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466391%7EILS%7E0&ps=1000",
           "isbn": "9781799507567"
+        },
+        {
+          "title": "Fangs and all",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467993%7EILS%7E0&ps=1000",
+          "isbn": "9780593327104"
         },
         {
           "title": "Ilustra. Book 2, Tidalrise",
@@ -3243,14 +3243,14 @@
           "isbn": "9781368089944"
         },
         {
-          "title": "Green Lantern. Vol. 4, Civil Corps",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466390%7EILS%7E0&ps=1000",
-          "isbn": "9781799502333"
-        },
-        {
           "title": "Sakamoto days. Volume 20, Belonging",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466397%7EILS%7E0&ps=1000",
           "isbn": "9781974762309"
+        },
+        {
+          "title": "Green Lantern. Vol. 4, Civil Corps",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466390%7EILS%7E0&ps=1000",
+          "isbn": "9781799502333"
         },
         {
           "title": "Moriarty the patriot. 16",
@@ -3293,14 +3293,14 @@
           "isbn": "9782505003236"
         },
         {
-          "title": "Naruto. 37, Le combat de Shikamaru!",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465756%7EILS%7E0&ps=1000",
-          "isbn": "9782505003786"
-        },
-        {
           "title": "Naruto. 35, Un nouveau duo!!",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465748%7EILS%7E0&ps=1000",
           "isbn": "9782505002963"
+        },
+        {
+          "title": "Naruto. 37, Le combat de Shikamaru!",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465756%7EILS%7E0&ps=1000",
+          "isbn": "9782505003786"
         },
         {
           "title": "?A tous les gar?cons. 2, P.S. je t'aime toujours",
@@ -3368,14 +3368,14 @@
           "isbn": "9782505004325"
         },
         {
-          "title": "Plum, un amour de chat. 4",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465449%7EILS%7E0&ps=1000",
-          "isbn": "9782302043251"
-        },
-        {
           "title": "Plum, un amour de chat. 3",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465448%7EILS%7E0&ps=1000",
           "isbn": "9782302042575"
+        },
+        {
+          "title": "Plum, un amour de chat. 4",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewgn3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465449%7EILS%7E0&ps=1000",
+          "isbn": "9782302043251"
         },
         {
           "title": "Plum, un amour de chat. 1",
@@ -3522,11 +3522,6 @@
           "isbn": "9798217411337"
         },
         {
-          "title": "A waltz to remember [large print edition]",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468719%7EILS%7E0&ps=1000",
-          "isbn": "9781420540659"
-        },
-        {
           "title": "Whisper Creek [large print edition] : a thriller",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468723%7EILS%7E0&ps=1000",
           "isbn": "9798900821177"
@@ -3545,6 +3540,11 @@
           "title": "We thought they'd never leave [large print edition] : musings on food and family",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468752%7EILS%7E0&ps=1000",
           "isbn": "9781420540345"
+        },
+        {
+          "title": "A waltz to remember [large print edition]",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468719%7EILS%7E0&ps=1000",
+          "isbn": "9781420540659"
         },
         {
           "title": "All In [large print edition] A 6:20 Man Thriller",
@@ -3842,14 +3842,14 @@
           "isbn": "9781039717947"
         },
         {
-          "title": "The big bully",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467983%7EILS%7E0&ps=1000",
-          "isbn": "9780593601587"
-        },
-        {
           "title": "Leaving Birdsong",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468017%7EILS%7E0&ps=1000",
           "isbn": "9780593461563"
+        },
+        {
+          "title": "The big bully",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467983%7EILS%7E0&ps=1000",
+          "isbn": "9780593601587"
         },
         {
           "title": "Vive la course !",
@@ -3857,14 +3857,14 @@
           "isbn": "9782017355144"
         },
         {
-          "title": "The Beijing burglar",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467978%7EILS%7E0&ps=1000",
-          "isbn": "9781250363855"
-        },
-        {
           "title": "At the flea market",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467966%7EILS%7E0&ps=1000",
           "isbn": "9798347112272"
+        },
+        {
+          "title": "The Beijing burglar",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467978%7EILS%7E0&ps=1000",
+          "isbn": "9781250363855"
         },
         {
           "title": "The Cogsworths",
@@ -3872,14 +3872,14 @@
           "isbn": "9780316599191"
         },
         {
-          "title": "Aux abris les alpagas",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466304%7EILS%7E0&ps=1000",
-          "isbn": "9782898591075"
-        },
-        {
           "title": "L'&icirc;le au tr&eacute;sor",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466308%7EILS%7E0&ps=1000",
           "isbn": "9782036071872"
+        },
+        {
+          "title": "Aux abris les alpagas",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466304%7EILS%7E0&ps=1000",
+          "isbn": "9782898591075"
         },
         {
           "title": "Kind of a pig deal",
@@ -3897,6 +3897,11 @@
           "isbn": "9798347107162"
         },
         {
+          "title": "Rosie, le dragon du cr&eacute;puscule",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466317%7EILS%7E0&ps=1000",
+          "isbn": "9781039720527"
+        },
+        {
           "title": "Val&eacute;rie et la rumeur au village",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466302%7EILS%7E0&ps=1000",
           "isbn": "9782925600039"
@@ -3912,11 +3917,6 @@
           "isbn": "9782211329620"
         },
         {
-          "title": "Rosie, le dragon du cr&eacute;puscule",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466317%7EILS%7E0&ps=1000",
-          "isbn": "9781039720527"
-        },
-        {
           "title": "Tomber dans les pommes",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466321%7EILS%7E0&ps=1000",
           "isbn": "9782898402692"
@@ -3927,16 +3927,6 @@
           "isbn": "9782017299110"
         },
         {
-          "title": "Potions galore!",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468459%7EILS%7E0&ps=1000",
-          "isbn": "9780008793784"
-        },
-        {
-          "title": "La machine myst&eacute;rieuse",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466310%7EILS%7E0&ps=1000",
-          "isbn": "9782226511744"
-        },
-        {
           "title": "The accidental world-slip of Astrid Verity",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467965%7EILS%7E0&ps=1000",
           "isbn": "9781646147625"
@@ -3945,6 +3935,16 @@
           "title": "Avatar Aang : the last airbender : the junior novelization",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467967%7EILS%7E0&ps=1000",
           "isbn": "9798217120833"
+        },
+        {
+          "title": "La machine myst&eacute;rieuse",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466310%7EILS%7E0&ps=1000",
+          "isbn": "9782226511744"
+        },
+        {
+          "title": "Potions galore!",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468459%7EILS%7E0&ps=1000",
+          "isbn": "9780008793784"
         },
         {
           "title": "La vedette de basketball",
@@ -3962,19 +3962,19 @@
           "isbn": "9781407193441"
         },
         {
-          "title": "Le concours de d&eacute;guisements",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466306%7EILS%7E0&ps=1000",
-          "isbn": "9782036089259"
+          "title": "La premi&egrave;re rentr&eacute;e scolaire",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466316%7EILS%7E0&ps=1000",
+          "isbn": "9782898452833"
         },
         {
-          "title": "Le nouvel enseignant",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466311%7EILS%7E0&ps=1000",
-          "isbn": "9781039720138"
+          "title": "Miraculous journey of Edward Tulane",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468022%7EILS%7E0&ps=1000",
+          "isbn": "9781536253108"
         },
         {
-          "title": "Le petit caneton rouge",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466313%7EILS%7E0&ps=1000",
-          "isbn": "9781039718890"
+          "title": "Fou du hockey! : le b&acirc;ton des champions",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466307%7EILS%7E0&ps=1000",
+          "isbn": "9782898247996"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ewjf2%22"
@@ -4032,6 +4032,11 @@
           "isbn": "9782898590313"
         },
         {
+          "title": "Catch, drive, release, recover",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466000%7EILS%7E0&ps=1000",
+          "isbn": "9781770868496"
+        },
+        {
           "title": "Stinking Beauty",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466018%7EILS%7E0&ps=1000",
           "isbn": "9780063469693"
@@ -4040,11 +4045,6 @@
           "title": "Un lama nomm&eacute; Z&eacute;phyr",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466100%7EILS%7E0&ps=1000",
           "isbn": "9782075237444"
-        },
-        {
-          "title": "Catch, drive, release, recover",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466000%7EILS%7E0&ps=1000",
-          "isbn": "9781770868496"
         },
         {
           "title": "Sous la coquille",
@@ -4057,14 +4057,14 @@
           "isbn": "9782075164917"
         },
         {
-          "title": "Un faon nomm&eacute; Noisette",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466105%7EILS%7E0&ps=1000",
-          "isbn": "9782075156189"
-        },
-        {
           "title": "Grapple with the Greeks!",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465517%7EILS%7E0&ps=1000",
           "isbn": "9781536219883"
+        },
+        {
+          "title": "Un faon nomm&eacute; Noisette",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466105%7EILS%7E0&ps=1000",
+          "isbn": "9782075156189"
         },
         {
           "title": "Un chiot nomm&eacute; Star",
@@ -4082,14 +4082,14 @@
           "isbn": "9782075220750"
         },
         {
-          "title": "Un h&eacute;risson nomm&eacute; Pompon",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466106%7EILS%7E0&ps=1000",
-          "isbn": "9782075213561"
-        },
-        {
           "title": "Une lapine nomm&eacute;e Praline",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466111%7EILS%7E0&ps=1000",
           "isbn": "9782075205566"
+        },
+        {
+          "title": "Un h&eacute;risson nomm&eacute; Pompon",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjf3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466106%7EILS%7E0&ps=1000",
+          "isbn": "9782075213561"
         },
         {
           "title": "Une petite loutre nomm&eacute;e Perle",
@@ -4347,14 +4347,14 @@
           "isbn": "9781805701996"
         },
         {
-          "title": "Nous sommes les roches et min&eacute;raux : un guide de g&eacute;ologie essentiel",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466263%7EILS%7E0&ps=1000",
-          "isbn": "9781039715981"
-        },
-        {
           "title": "Run. Sing. Dream",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468040%7EILS%7E0&ps=1000",
           "isbn": "9781636551760"
+        },
+        {
+          "title": "Nous sommes les roches et min&eacute;raux : un guide de g&eacute;ologie essentiel",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466263%7EILS%7E0&ps=1000",
+          "isbn": "9781039715981"
         },
         {
           "title": "L'Univers est un ninja : le livre oubli?e : guide de la s?erie",
@@ -4397,14 +4397,14 @@
           "isbn": "9781806500345"
         },
         {
-          "title": "Ma vie en famille d'accueil",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466257%7EILS%7E0&ps=1000",
-          "isbn": "9782925213871"
-        },
-        {
           "title": "Survie et orientation en for&ecirc;t : guide d'initiation",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466270%7EILS%7E0&ps=1000",
           "isbn": "9782898420740"
+        },
+        {
+          "title": "Ma vie en famille d'accueil",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466257%7EILS%7E0&ps=1000",
+          "isbn": "9782925213871"
         },
         {
           "title": "Le jour du Souvenir",
@@ -4422,6 +4422,11 @@
           "isbn": "9798347116522"
         },
         {
+          "title": "Ton incroyable cerveau : d&eacute;couvre le plus merveilleux et myst&eacute;rieux labyrinthe de l'univers",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466272%7EILS%7E0&ps=1000",
+          "isbn": "9782897734152"
+        },
+        {
           "title": "Comment sympathiser avec un ours ? : le meilleur guide pour partir &agrave; l'aventure",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466255%7EILS%7E0&ps=1000",
           "isbn": "9791040122258"
@@ -4430,11 +4435,6 @@
           "title": "Les pyramides",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466267%7EILS%7E0&ps=1000",
           "isbn": "9782215194361"
-        },
-        {
-          "title": "Ton incroyable cerveau : d&eacute;couvre le plus merveilleux et myst&eacute;rieux labyrinthe de l'univers",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466272%7EILS%7E0&ps=1000",
-          "isbn": "9782897734152"
         },
         {
           "title": "La Rome antique",
@@ -4697,19 +4697,19 @@
           "isbn": "9782898071683"
         },
         {
-          "title": "I love my dog with The Very Hungry Caterpillar",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468456%7EILS%7E0&ps=1000",
-          "isbn": "9798217246717"
-        },
-        {
           "title": "Les canards",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467759%7EILS%7E0&ps=1000",
           "isbn": "9782898072093"
         },
         {
-          "title": "Les serpents",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467779%7EILS%7E0&ps=1000",
-          "isbn": "9782898072390"
+          "title": "Ourson et Pinson. Le pique-nique et autres histoires",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467782%7EILS%7E0&ps=1000",
+          "isbn": "9782211352574"
+        },
+        {
+          "title": "Les paresseux",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467781%7EILS%7E0&ps=1000",
+          "isbn": "9782898072338"
         },
         {
           "title": "Les poules",
@@ -4722,14 +4722,9 @@
           "isbn": "9782898072192"
         },
         {
-          "title": "Les paresseux",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467781%7EILS%7E0&ps=1000",
-          "isbn": "9782898072338"
-        },
-        {
-          "title": "Ourson et Pinson. Le pique-nique et autres histoires",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467782%7EILS%7E0&ps=1000",
-          "isbn": "9782211352574"
+          "title": "Les serpents",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467779%7EILS%7E0&ps=1000",
+          "isbn": "9782898072390"
         },
         {
           "title": "Les marmottes",
@@ -4747,14 +4742,9 @@
           "isbn": "9781774880678"
         },
         {
-          "title": "Les manchots",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467773%7EILS%7E0&ps=1000",
-          "isbn": "9782898072161"
-        },
-        {
-          "title": "Les loups",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467786%7EILS%7E0&ps=1000",
-          "isbn": "9782898072024"
+          "title": "I love my dog with The Very Hungry Caterpillar",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468456%7EILS%7E0&ps=1000",
+          "isbn": "9798217246717"
         },
         {
           "title": "Les castors",
@@ -4767,6 +4757,16 @@
           "isbn": "9782898072154"
         },
         {
+          "title": "Les loups",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467786%7EILS%7E0&ps=1000",
+          "isbn": "9782898072024"
+        },
+        {
+          "title": "Les manchots",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467773%7EILS%7E0&ps=1000",
+          "isbn": "9782898072161"
+        },
+        {
           "title": "Les mouffettes",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467775%7EILS%7E0&ps=1000",
           "isbn": "9782898071621"
@@ -4777,9 +4777,9 @@
           "isbn": "9781662527968"
         },
         {
-          "title": "Les dauphins",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467767%7EILS%7E0&ps=1000",
-          "isbn": "9782898071102"
+          "title": "Les chats",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467761%7EILS%7E0&ps=1000",
+          "isbn": "9782898071324"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ewjx2%22"
@@ -4837,14 +4837,14 @@
           "isbn": "9781039714663"
         },
         {
-          "title": "Bonne f&ecirc;te R&eacute;mi !",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465479%7EILS%7E0&ps=1000",
-          "isbn": "9782891449601"
-        },
-        {
           "title": "Ouille, ouille, ouille!",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465500%7EILS%7E0&ps=1000",
           "isbn": "9782898370113"
+        },
+        {
+          "title": "Bonne f&ecirc;te R&eacute;mi !",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465479%7EILS%7E0&ps=1000",
+          "isbn": "9782891449601"
         },
         {
           "title": "Premi&egrave;re nuit &agrave; l'h&ocirc;tel des petites b&ecirc;tes",
@@ -4932,9 +4932,9 @@
           "isbn": "9781039716728"
         },
         {
-          "title": "Le chat raplapla : la mascotte de classe",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466164%7EILS%7E0&ps=1000",
-          "isbn": "9781039714632"
+          "title": "The little house that needed a witch",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewjx3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465518%7EILS%7E0&ps=1000",
+          "isbn": "9781782509837"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ewjx3%22"
@@ -5142,11 +5142,6 @@
           "isbn": "9781662621321"
         },
         {
-          "title": "Embers of magic",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467989%7EILS%7E0&ps=1000",
-          "isbn": "9780063427327"
-        },
-        {
           "title": "Salt water blood",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468042%7EILS%7E0&ps=1000",
           "isbn": "9781665986076"
@@ -5157,19 +5152,24 @@
           "isbn": "9798225029760"
         },
         {
+          "title": "Embers of magic",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1467989%7EILS%7E0&ps=1000",
+          "isbn": "9780063427327"
+        },
+        {
           "title": "Welcome to sex! : your no-silly-questions guide to pleasure, sexuality, and figuring it out",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468068%7EILS%7E0&ps=1000",
           "isbn": "9781536246858"
         },
         {
-          "title": "What feeds below",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468469%7EILS%7E0&ps=1000",
-          "isbn": "9781967967247"
-        },
-        {
           "title": "Mark of the warrior",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468019%7EILS%7E0&ps=1000",
           "isbn": "9781250902702"
+        },
+        {
+          "title": "What feeds below",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468469%7EILS%7E0&ps=1000",
+          "isbn": "9781967967247"
         },
         {
           "title": "We're here, we're queer! : a history of LGBTQ+ activism",
@@ -5192,14 +5192,14 @@
           "isbn": "9782749960319"
         },
         {
-          "title": "Nous",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465764%7EILS%7E0&ps=1000",
-          "isbn": "9782075211802"
-        },
-        {
           "title": "Heartless hunter [?edition fran?caise]",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465744%7EILS%7E0&ps=1000",
           "isbn": "9782266335997"
+        },
+        {
+          "title": "Nous",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewya3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465764%7EILS%7E0&ps=1000",
+          "isbn": "9782075211802"
         },
         {
           "title": "L'artefact du zodiaque",
@@ -5397,16 +5397,6 @@
           "isbn": "9791036647918"
         },
         {
-          "title": "Partita [sound recording] : a novel",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewa2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466334%7EILS%7E0&ps=1000",
-          "isbn": "9780063577572"
-        },
-        {
-          "title": "The family Cross [sound recording]",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewa2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466336%7EILS%7E0&ps=1000",
-          "isbn": "9798228917200"
-        },
-        {
           "title": "La locataire [enregistrement sonore (MP3)]",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewa2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468703%7EILS%7E0&ps=1000",
           "isbn": "9791036649691"
@@ -5415,6 +5405,16 @@
           "title": "Juste apr&egrave;s dieu, il y a papa [enregistrement sonore (MP3)]",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewa2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468706%7EILS%7E0&ps=1000",
           "isbn": "9791035422479"
+        },
+        {
+          "title": "Partita [sound recording] : a novel",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewa2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466334%7EILS%7E0&ps=1000",
+          "isbn": "9780063577572"
+        },
+        {
+          "title": "The family Cross [sound recording]",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewa2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466336%7EILS%7E0&ps=1000",
+          "isbn": "9798228917200"
         },
         {
           "title": "Les morts ne chantent pas [enregistrement sonore (MP3)]",
@@ -5820,11 +5820,6 @@
           "isbn": "9798217411337"
         },
         {
-          "title": "A waltz to remember [large print edition]",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468719%7EILS%7E0&ps=1000",
-          "isbn": "9781420540659"
-        },
-        {
           "title": "Whisper Creek [large print edition] : a thriller",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468723%7EILS%7E0&ps=1000",
           "isbn": "9798900821177"
@@ -5843,6 +5838,11 @@
           "title": "We thought they'd never leave [large print edition] : musings on food and family",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468752%7EILS%7E0&ps=1000",
           "isbn": "9781420540345"
+        },
+        {
+          "title": "A waltz to remember [large print edition]",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewlt2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468719%7EILS%7E0&ps=1000",
+          "isbn": "9781420540659"
         },
         {
           "title": "All In [large print edition] A 6:20 Man Thriller",
