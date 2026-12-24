@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:58:49.281Z",
+  "generatedAt": "2026-12-24T20:20:09.747Z",
   "targets": [
     {
       "key": "fiction",
@@ -84,7 +84,7 @@
     {
       "key": "scifi@2",
       "ok": true,
-      "itemCount": 16
+      "itemCount": 17
     },
     {
       "key": "scifi@3",
@@ -114,7 +114,7 @@
     {
       "key": "genFiction@2",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 29
     },
     {
       "key": "genFiction@3",
