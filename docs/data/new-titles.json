@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:36:21.617Z",
+  "generatedAt": "2026-12-30T00:58:52.728Z",
   "lists": {
     "fiction": {
       "items": [
@@ -1209,11 +1209,6 @@
           "isbn": "9780760346464"
         },
         {
-          "title": "Dianarama : the betrayal of Prince Diana",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468369%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
-          "isbn": "9781405982603"
-        },
-        {
           "title": "Fights worth fighting : finding strength in struggle",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468280%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781400255177"
@@ -1237,6 +1232,11 @@
           "title": "Is this a funny story? : a stage-four memoir",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468400%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
           "isbn": "9781997701590"
+        },
+        {
+          "title": "All the queen's men : power, ambition, and the making of Elizabeth I",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ewnf2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1468355%7EILS%7E0&lm=BIOGRAPHY&ps=1000",
+          "isbn": "9798897101900"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ewnf2%22&te=&lm=BIOGRAPHY"
@@ -1449,14 +1449,14 @@
           "isbn": "9781849163163"
         },
         {
-          "title": "The redemption of Alexander Seaton",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466396%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9781847247919"
-        },
-        {
           "title": "The devil's recruit",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466382%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9781849163194"
+        },
+        {
+          "title": "The redemption of Alexander Seaton",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew2%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1466396%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781847247919"
         },
         {
           "title": "The faithful",
@@ -1634,11 +1634,6 @@
           "isbn": "9781250159373"
         },
         {
-          "title": "A field guide to death and deceit",
-          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465782%7EILS%7E0&lm=MYSTERY&ps=1000",
-          "isbn": "9798892426794"
-        },
-        {
           "title": "Death at a Scottish Halloween",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465776%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9798892426459"
@@ -1647,6 +1642,11 @@
           "title": "Death on the books",
           "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465777%7EILS%7E0&lm=MYSTERY&ps=1000",
           "isbn": "9798892427333"
+        },
+        {
+          "title": "Luck and judgement",
+          "link": "https://catalogue.winnipeg.ca/client/en_US/default/search/detailnonmodal?qu=%22n2ew3%22&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A1465286%7EILS%7E0&lm=MYSTERY&ps=1000",
+          "isbn": "9781454968566"
         }
       ],
       "catalogueUrl": "https://catalogue.winnipeg.ca/client/en_US/default/search/results?qu=%22n2ew3%22&te=&lm=MYSTERY"
