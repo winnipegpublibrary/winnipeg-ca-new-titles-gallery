@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T03:48:03.907Z",
+  "generatedAt": "2027-01-02T11:48:44.303Z",
   "targets": [
     {
       "key": "fiction",
@@ -34,7 +34,7 @@
     {
       "key": "biography",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 11
     },
     {
       "key": "biography@2",
@@ -44,27 +44,27 @@
     {
       "key": "biography@3",
       "ok": true,
-      "itemCount": 5
+      "itemCount": 30
     },
     {
       "key": "mystery",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 4
     },
     {
       "key": "mystery@2",
       "ok": true,
-      "itemCount": 13
+      "itemCount": 30
     },
     {
       "key": "mystery@3",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 13
     },
     {
       "key": "romance",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 2
     },
     {
       "key": "romance@2",
@@ -74,52 +74,52 @@
     {
       "key": "romance@3",
       "ok": true,
-      "itemCount": 17
+      "itemCount": 30
     },
     {
       "key": "scifi",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 1
     },
     {
       "key": "scifi@2",
       "ok": true,
-      "itemCount": 17
+      "itemCount": 30
     },
     {
       "key": "scifi@3",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 17
     },
     {
       "key": "inspirational",
       "ok": true,
-      "itemCount": 1
+      "itemCount": 30
     },
     {
       "key": "inspirational@2",
       "ok": true,
-      "itemCount": 0
+      "itemCount": 1
     },
     {
       "key": "inspirational@3",
       "ok": true,
-      "itemCount": 4
+      "itemCount": 0
     },
     {
       "key": "genFiction",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 8
     },
     {
       "key": "genFiction@2",
       "ok": true,
-      "itemCount": 29
+      "itemCount": 30
     },
     {
       "key": "genFiction@3",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 29
     },
     {
       "key": "graphicNovels",
@@ -139,22 +139,22 @@
     {
       "key": "largeType",
       "ok": true,
-      "itemCount": 0
+      "itemCount": 30
     },
     {
       "key": "largeType@2",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 0
     },
     {
       "key": "largeType@3",
       "ok": true,
-      "itemCount": 18
+      "itemCount": 30
     },
     {
       "key": "childrensFiction",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 29
     },
     {
       "key": "childrensFiction@2",
@@ -179,7 +179,7 @@
     {
       "key": "childrensNonfiction@3",
       "ok": true,
-      "itemCount": 5
+      "itemCount": 30
     },
     {
       "key": "pictureBooks",
@@ -199,47 +199,47 @@
     {
       "key": "youngAdult",
       "ok": true,
-      "itemCount": 30
+      "itemCount": 22
     },
     {
       "key": "youngAdult@2",
       "ok": true,
-      "itemCount": 16
+      "itemCount": 30
     },
     {
       "key": "youngAdult@3",
       "ok": true,
-      "itemCount": 18
+      "itemCount": 16
     },
     {
       "key": "audiobooks",
       "ok": true,
-      "itemCount": 9
+      "itemCount": 0
     },
     {
       "key": "audiobooks@2",
       "ok": true,
-      "itemCount": 24
+      "itemCount": 9
     },
     {
       "key": "audiobooks@3",
       "ok": true,
-      "itemCount": 7
+      "itemCount": 24
     },
     {
       "key": "dvd",
       "ok": true,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "key": "dvd@2",
       "ok": true,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "key": "dvd@3",
       "ok": true,
-      "itemCount": 4
+      "itemCount": 1
     },
     {
       "key": "musicCd",
